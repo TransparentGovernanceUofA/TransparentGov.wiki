@@ -4,6 +4,7 @@ Duration: 2hr
 
 ## General Discussion
 - Method of communication: Discord
+- Designated extra meeting time: Thursdays, 15:20 - 17:00
 
 ## Questions for Marion, Ann, Meg, and Barbosa
 - Are we altering the existing website or making a new one? Tools for the website?
