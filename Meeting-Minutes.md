@@ -1,5 +1,7 @@
 # **2018-01-17**
-Location: CSC-262 (In-Person); Duration: 2hr
+Location | Time | Duration
+:------: |:----:| :------:
+CSC-262 | 12:00 - 14:00 | 2hr
 
 
 ## General Discussion
@@ -31,7 +33,7 @@ Visualization
 - What graph does the client want?
 
 
-## Sprint 1
+## Sprint 1 Planning
 - Requirements (use cases, user stories, prepare a template, prioritize them, number them)
 - Nagivation/UI (Nav diagram, story board/screens, amount of detail needed?)
 - High Level Design (Draw.io/lucid charts)
