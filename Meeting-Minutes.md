@@ -12,8 +12,9 @@ Location: CSC-262 (In-Person); Duration: 2hr
 - Are we altering the existing website or making a new one? Tools for the website?
 - Is this 4 separate tools? Do you envision a set of back-end/front-end?
 - Knowledge graphs: Accessible to public/private only? Different types for different users?
-- What will data dump look like? (How regular is the data, when is it available)
+- What will data dump look like? (How regular is the data, when will it be available, request examples)
 - Will it be their cybera account we work on?
+- What languages do current tools use?
 
 
 ## Brainstorming
@@ -35,3 +36,5 @@ Visualization
 - Nagivation/UI (Nav diagram, story board/screens, amount of detail needed?)
 - High Level Design (Draw.io/lucid charts)
 - Release Planning (Create page on wiki - professional so that client can view, only 4 sprints)
+- Project Overview (Glossary, list of competitors?)
+- Meetings (Minutes, Times)
