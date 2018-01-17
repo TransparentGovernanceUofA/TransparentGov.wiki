@@ -1,10 +1,12 @@
 # **2018-01-17**
-Location: CSC-262 (In-Person)
-Duration: 2hr
+Location: CSC-262 (In-Person); Duration: 2hr
+
 
 ## General Discussion
 - Method of communication: Discord
 - Designated extra meeting time: Thursdays, 15:20 - 17:00
+- Outlined plans for Sprint 1
+
 
 ## Questions for Marion, Ann, Meg, and Barbosa
 - Are we altering the existing website or making a new one? Tools for the website?
@@ -12,6 +14,7 @@ Duration: 2hr
 - Knowledge graphs: Accessible to public/private only? Different types for different users?
 - What will data dump look like? (How regular is the data, when is it available)
 - Will it be their cybera account we work on?
+
 
 ## Brainstorming
 Data Ingestion
@@ -25,3 +28,10 @@ Search
 
 Visualization 
 - What graph does the client want?
+
+
+## Sprint 1
+- Requirements (use cases, user stories, prepare a template, prioritize them, number them)
+- Nagivation/UI (Nav diagram, story board/screens, amount of detail needed?)
+- High Level Design (Draw.io/lucid charts)
+- Release Planning (Create page on wiki - professional so that client can view, only 4 sprints)
