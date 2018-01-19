@@ -4,6 +4,32 @@ This is the location for documenting all project requirements as they come in. U
 
 ## User Story #XX
 As a _______ I want to ______ so that I can ________.
+Related Use Cases: 
 
 ## Use Case #XXX
-Name: 
+<table>
+    <tr>
+        <td>Name</td>
+        <td>_________</td>
+    </tr>
+    <tr>
+        <td>Participating Actors</td>
+        <td>_________</td>
+    </tr>
+    <tr>
+        <td>Goal</td>
+        <td>_________</td>
+    </tr>
+    <tr>
+        <td>Trigger</td>
+        <td>_________</td>
+    </tr>
+    <tr>
+        <td>Preconditions</td>
+        <td>_________</td>
+    </tr>
+    <tr>
+        <td>Postconditions</td>
+        <td>_________</td>
+    </tr>
+</table>
