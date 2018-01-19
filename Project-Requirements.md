@@ -33,3 +33,9 @@ Related Use Cases:
         <td>_________</td>
     </tr>
 </table>
+
+# Requirement Scratch Space
+Write down anything here that doesn't have a use case or user story yet.
+# User Stories
+
+# Use Cases
