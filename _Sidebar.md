@@ -1,7 +1,8 @@
 # [TransparentGov Wiki](Home)
 * Sprint 1
   * [Requirements](Requirements)
-    * [Requirement Details](Requirement-Details)
+    * [User Stories](User-Stories)
+    * [Use Cases](Use-Cases)
   * [Mockup](Interface-Mockup)
     * [Storyboard](Storyboard)
   * [Releases](Releases)
