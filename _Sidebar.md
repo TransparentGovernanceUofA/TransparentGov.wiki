@@ -1,4 +1,6 @@
 # [TransparentGov Wiki](Home)
+* Records
+  * [Meeting Minutes](Meeting-Minutes)
 * Sprint 1
   * [Requirements](Requirements)
     * [User Stories](User-Stories)
