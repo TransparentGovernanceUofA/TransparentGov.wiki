@@ -26,7 +26,7 @@ As a Member I want to be able to search the full text of all PDFs so that I can 
 As a Citizen I want to see a visualization of relationships between topics so that I can understand which topics are important or are currently being discussed.
 
 ## User Story #04
-As a Citizen I want to see a visualization of relationships between so that I can ________.
+As a Citizen I want to see a visualization of relationships between committees and participants so that I can see who is in charge of certain issues.
 
 # List of Non-Functional User Stories
 
