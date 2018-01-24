@@ -4,7 +4,6 @@ As a _______ I want to ______ so that I can ________.
 
 Related Use Cases: _______
 
-
 ## Known Actors
 The following people are expected to use the system
 1. Citizen: Any member of the public, granted access to public records. They are not expected to be technically minded, nor to have any real knowledge of the types of data available to them.
@@ -28,29 +27,50 @@ As a Citizen I want to see a visualization of topics so that I can understand wh
 ## User Story #0.04
 As a Citizen I want to see a visualization of committees and participants so that I can see who is in charge of certain issues.
 
-## User Story #0.05
-As an Admin I want to be able to add, edit or remove PDFs so that I can control what information is accessible to the public.
+# User Story #0.05
+As a Citizen or Member I want to view the key information about the entity presented in a box to the right of search results. 
+(eg1. Member - Name, Role, Term Start, Term End, Status, Email Address, Faculty, Job Title, committees sits on etc. 
+  eg2: Committee - Name, Committee ID, Description, Committee Coordinators Names Etc.)
 
 ## User Story #0.06
-As an Admin I want to be able to set viewing permissions on a PDF so that I can control if a PDF can be seen by only members or by members and the public.
+As an Admin I want to be able to add, edit or remove PDFs so that I can control what information is accessible to the public.
 
 ## User Story #0.07
-As an Citizen or Member I want to be able see how many committees a member sits on.
+As an Admin I want to be able to set viewing permissions on a PDF so that I can control if a PDF can be seen by only members or by members and the public.
 
 ## User Story #0.08
-As a Citizen or Member I want to be able to make a search from the front page so that I can quickly find PDFs without having to navigate menus.
+As a Citizen or Member I want to be able see which committees a member sits on.
 
 ## User Story #0.09
-As a Citizen or Member I want to be able to see other topics that are related to my search term. 
+As a Citizen or Member I want to be able to make a search from the front page so that I can quickly find PDFs without having to navigate menus.
 
 ## User Story #0.10
-As a Member I want to be able to get a list of PDFs that will be relevant to my meetings today so that I can quickly get up to speed for a meeting.
+As a Citizen or Member I want to be able to see synonyms and related topics to my search term. 
+(eg1. ethics - moral, justice, human rights; 
+eg2: Adam - Did you mean Adam Brown or Adam Smith?)
 
 ## User Story #0.11
-As a Citizen I want to be able to tell the governance boards what sort of information I am looking for so that the tools can be improved.
+As a Citizen or Member I want my misspelled search term to be corrected so that I can find the correct topics from any document.
 
 ## User Story #0.12
+As a Citizen or Member I want to compensate for common input typing errors so that I can find the correct topics from any document. 
+(eg: plant - did you mean planet)
+
+## User Story #0.13
+As a Citizen or Member I want to be able to see results that are related to the root word/derivative words of my search term so that I can find the exact topic anywhere in a document.
+(eg. ethics, ethical, ethically)
+
+## User Story #0.14
+As a Member I want to be able to get a list of PDFs that will be relevant to my meetings today so that I can quickly get up to speed for a meeting.
+
+## User Story #0.15
+As a Citizen I want to be able to tell the governance boards what sort of information I am looking for so that the tools can be improved.
+
+## User Story #0.16
 As a Member or Admin I want to be able to see some statistics about searches that are being made so that I know how the tool is being used.
+
+## User Story #0.17
+As a Citizen or Member I want to be able to see the trending topics. 
 
 # List of Non-Functional User Stories
 
@@ -62,4 +82,7 @@ As a Citizen or Member I want to perform an advanced search (containing several 
 
 ## User Story #1.03
 As a Citizen or Member I want to have complete documentation of the search functionalities or query language so that I can learn what I can do to have better searches.
+
+## User Story #1.04
+As a Citizen or Member I want to be able to access the system from a mobile device presented in a mobile-friendly format so that it is more user-friendly.
 
