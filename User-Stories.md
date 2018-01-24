@@ -27,7 +27,7 @@ As a Citizen I want to see a visualization of topics so that I can understand wh
 ## User Story #0.04
 As a Citizen I want to see a visualization of committees and participants so that I can see who is in charge of certain issues.
 
-# User Story #0.05
+## User Story #0.05
 As a Citizen or Member I want to view the key information about the entity presented in a box to the right of search results. 
 (eg1. Member - Name, Role, Term Start, Term End, Status, Email Address, Faculty, Job Title, committees sits on etc. 
   eg2: Committee - Name, Committee ID, Description, Committee Coordinators Names Etc.)
