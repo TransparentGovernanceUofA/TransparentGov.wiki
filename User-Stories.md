@@ -69,8 +69,6 @@ As a Citizen I want to be able to tell the governance boards what sort of inform
 ## User Story #0.16
 As a Member or Admin I want to be able to see some statistics about searches that are being made so that I know how the tool is being used.
 
-## User Story #0.17
-As a Citizen or Member I want to be able to see the trending topics. 
 
 # List of Non-Functional User Stories
 
