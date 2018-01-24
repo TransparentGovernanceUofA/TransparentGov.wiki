@@ -34,7 +34,23 @@ As an Admin I want to be able to add, edit or remove PDFs so that I can control 
 ## User Story #0.06
 As an Admin I want to be able to set viewing permissions on a PDF so that I can control if a PDF can be seen by only members or by members and the public.
 
+## User Story #0.07
+As an Citizen or Member I want to be able see how many committees a member sits on.
 
+## User Story #0.08
+As a Citizen or Member I want to be able to make a search from the front page so that I can quickly find PDFs without having to navigate menus.
+
+## User Story #0.09
+As a Citizen or Member I want to be able to see other topics that are related to my search term. 
+
+## User Story #0.10
+As a Member I want to be able to get a list of PDFs that will be relevant to my meetings today so that I can quickly get up to speed for a meeting.
+
+## User Story #0.11
+As a Citizen I want to be able to tell the governance boards what sort of information I am looking for so that the tools can be improved.
+
+## User Story #0.12
+As a Member or Admin I want to be able to see some statistics about searches that are being made so that I know how the tool is being used.
 
 # List of Non-Functional User Stories
 
@@ -42,4 +58,8 @@ As an Admin I want to be able to set viewing permissions on a PDF so that I can 
 As a Member I want to be able to perform a basic search (containing only 1 key phrase) in less than 5 seconds so that I can find PDFs I need before a meeting begins.
 
 ## User Story #1.02
-As a _______ I want to ______ so that I can ________.
+As a Citizen or Member I want to perform an advanced search (containing several key phrases) in less than 10 seconds so that I can get PDFs that match a very specific set of criteria.
+
+## User Story #1.03
+As a Citizen or Member I want to have complete documentation of the search functionalities or query language so that I can learn what I can do to have better searches.
+
