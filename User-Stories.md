@@ -1,6 +1,6 @@
 Detailed user stories go here using the following template:
 ## User Story 
-#[0 for Functional Requirements/1 for non-functional].XX
+# [0 for Functional Requirements/1 for non-functional].XX
 As a _______ I want to ______ so that I can ________.
 
 Related Use Cases: _______
