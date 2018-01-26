@@ -134,4 +134,26 @@ CSC-262 | 12:00 - 14:00 | 2hr
 -- Glossary, List of similar products, Description (tentative assignment: Vuk)
 -- MUST BE USING GITHUB issues
 
+## Eleni
+- Sharepoint data is transformed into PDF
+- There is extra information attached onto the PDFs after they are generated
+- Take note of the UML diagram that was sent, it describes the excel dump we were sent
+- First step: bring up PDFs that mention a phrase/keyword
+- Second step: bring up only the relevant information from each PDF, what it is describing, and what other sections it links to, some sort of visualization
+- Third step: Take text, analyze syntax structure, auto label everything semantically (nouns, relations: eg. Stroulia said "blah"). Job is to take the text from the PDF's, take all the people we have from the knowledge graph from the spreadsheets, and then extract knowledge from the PDF's.
 
+- We could potentially solve this basically with SOLR, find the appropriate PDFs to scan
+- SPARQL is used to scan triple ("Eleni", is, "Human"), which is a storage of relationships
+
+- We have 2 options
+- We either go relational database, or we go SPARQL style
+- SPARQL + knowledge graphs
+-- We need to get information from the excel, build knowledge graphs by defining all the data as triples
+-- Then use NLP to extract more information and add more triples
+- RElational
+- Take spreadsheets -> SQL
+- Use SOLR to index text, get information that matches the diagram of entities
+- Then do NLP to get more information and add more data
+
+- Recommended d3.js that will implement many visualizations
+- 
