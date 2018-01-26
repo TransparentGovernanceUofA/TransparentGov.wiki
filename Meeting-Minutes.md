@@ -99,3 +99,39 @@ SAB-307 | 13:00 - 14:00 | 1hr
 * “We need your expert analysis”
 * “If it could be a search function”
 * “A webtool, some predefined functions?”
+
+# **2018-01-26**
+Location | Time | Duration
+:------: |:----:| :------:
+CSC-262 | 12:00 - 14:00 | 2hr
+
+
+## General Discussion
+- Questions to answer Eleni's emails
+- Do you have a good idea on what you will be delivering
+-- A search page, that has a well defined search syntax, very minimalist design
+-- Should have some predefined questions with associated pre-made searches that people will find interesting
+-- Visualizations we are not sure on yet
+-- We take excel files, parse into database, deliver database queries using the SPARQL language
+
+## Diego
+- We need a github repo
+- Need record of all meetings
+- THere is a reasrearch component of this project
+-- You need to be able to take text and extract entities out of them to place in the database also
+-- Eg. "Bill Gates founded Microsoft", extract bill gates, microsoft, founding relationship
+- How do you think the system will look
+-- Our definition given
+-- Its not very clear - WE NEED TO SCHEDULE A MEETING WITH ELENI
+- What technologies will you be using
+-- Denilson is going to tell you which libraries to use to extract the entities
+- Repo
+-- Need use cases (Tentative assignment: Julienne and Chris)
+-- Mockups and navigation diagram (tentative assignment: Austin)
+-- 2 UML diagram, component, class, plus the high level diagram (tentative assignment: Cecilia)
+--- The diagrams need more descriptions and notes than normal so Diego understands
+-- A GANTT chart, with people assigned to the task
+-- Glossary, List of similar products, Description (tentative assignment: Vuk)
+-- MUST BE USING GITHUB issues
+
+
