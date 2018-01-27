@@ -1,3 +1,21 @@
+# Project Overview
+
+# Project Glossary
+
+# Storyboarding
+
+# Use Cases / User Stories
+
+# Technical Resources
+
+# Similar Products
+
+
+
+***
+Old Page Contents
+***
+
 This is the location for documenting all project requirements as they come in. User stories should be obtained from the stakeholders, then translated into use cases by team members and reviewed or approved by the stakeholder.
 
 # Templates
