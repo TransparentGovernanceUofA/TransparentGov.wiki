@@ -42,9 +42,6 @@ The following people are expected to use the system
 1. Functional: requirements detailing a feature of the system that can be used to obtain a goal
 2. Non-functional: requirements detailing a quality of the system that is experienced as it is used.
 
-# List of Functional User Stories
-## User Story #0.01
-
 
 <table>
   <tr>
@@ -78,7 +75,7 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.02
+
 <table>
   <tr>
     <th>US.2</th>
@@ -111,7 +108,7 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.03
+
 <table>
   <tr>
     <th>US.3</th>
@@ -144,7 +141,7 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.04
+
 <table>
   <tr>
     <th>US.4</th>
@@ -177,7 +174,6 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.05
 <table>
   <tr>
     <th>US.5</th>
@@ -212,7 +208,7 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.06
+
 <table>
   <tr>
     <th>US.6</th>
@@ -245,7 +241,7 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.07
+
 <table>
   <tr>
     <th>US.7</th>
@@ -278,7 +274,7 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.08
+
 <table>
   <tr>
     <th>US.8</th>
@@ -311,7 +307,7 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.09
+
 <table>
   <tr>
     <th>US.9</th>
@@ -344,7 +340,7 @@ The following people are expected to use the system
   </tr>
 </table>
 
-## User Story #0.10
+
 <table>
   <tr>
     <th>US.10</th>
@@ -379,7 +375,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #0.11
+
 <table>
   <tr>
     <th>US.11</th>
@@ -412,7 +408,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #0.12
 <table>
   <tr>
     <th>US.12</th>
@@ -446,7 +441,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #0.13
 <table>
   <tr>
     <th>US.13</th>
@@ -480,7 +474,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #0.14
 <table>
   <tr>
     <th>US.14</th>
@@ -513,7 +506,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #0.15
 <table>
   <tr>
     <th>US.15</th>
@@ -546,7 +538,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #0.16
 <table>
   <tr>
     <th>US.16</th>
@@ -580,9 +571,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 </table>
 
 
-# List of Non-Functional User Stories
-
-## User Story #1.01
 <table>
   <tr>
     <th>US.17</th>
@@ -615,7 +603,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #1.02
 <table>
   <tr>
     <th>US.18</th>
@@ -648,7 +635,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #1.03
 <table>
   <tr>
     <th>US.19</th>
@@ -681,7 +667,6 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-## User Story #1.04
 <table>
   <tr>
     <th>US.20</th>
