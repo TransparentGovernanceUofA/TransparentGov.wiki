@@ -28,7 +28,7 @@ Detailed user stories go here using the following template:
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted -> Accepted -> In Progress -> In Review -> </td>
+    <td>Unaccepted -> Accepted -> In Progress -> In Review -> Completed</td>
   </tr>
 </table>
 
