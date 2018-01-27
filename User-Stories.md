@@ -1,8 +1,29 @@
 Detailed user stories go here using the following template:
+
+<table>
+  <tr>
+    <th>US.1</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>______</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ## User Story # [0 for Functional Requirements/1 for non-functional].XX
 As a _______ I want to ______ so that I can ________.
 
-Related Use Cases: _______
+- AC1: 
 
 ## Known Actors
 The following people are expected to use the system
