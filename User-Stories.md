@@ -95,7 +95,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -196,7 +196,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -229,7 +229,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Admin</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -262,7 +262,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Admin</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -295,7 +295,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -328,7 +328,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -363,7 +363,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -396,7 +396,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -430,7 +430,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -464,7 +464,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -497,7 +497,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -563,7 +563,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Member, Admin</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -599,7 +599,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -632,7 +632,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -665,7 +665,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -698,7 +698,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
