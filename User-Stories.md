@@ -2,7 +2,7 @@ Detailed user stories go here using the following template:
 
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.X</th>
     <th></th>
   </tr>
   <tr>
@@ -31,11 +31,6 @@ Detailed user stories go here using the following template:
     <td>Unaccepted -> Accepted -> In Progress -> In Review -> </td>
   </tr>
 </table>
-
-## User Story # [0 for Functional Requirements/1 for non-functional].XX
-As a _______ I want to ______ so that I can ________.
-
-- AC1: 
 
 ## Known Actors
 The following people are expected to use the system
@@ -86,7 +81,7 @@ The following people are expected to use the system
 ## User Story #0.02
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.2</th>
     <th></th>
   </tr>
   <tr>
@@ -108,7 +103,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -119,7 +114,7 @@ The following people are expected to use the system
 ## User Story #0.03
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.3</th>
     <th></th>
   </tr>
   <tr>
@@ -141,7 +136,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -152,7 +147,7 @@ The following people are expected to use the system
 ## User Story #0.04
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.4</th>
     <th></th>
   </tr>
   <tr>
@@ -174,7 +169,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -185,12 +180,12 @@ The following people are expected to use the system
 ## User Story #0.05
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.5</th>
     <th></th>
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to view the key information about the entity presented in a box to the right of search results. 
+    <td>As a Citizen or Member I want to view the key information about the entity presented in a box to the right of search results if the search matches an entity.
 (eg1. Member - Name, Role, Term Start, Term End, Status, Email Address, Faculty, Job Title, committees sits on etc. 
   eg2: Committee - Name, Committee ID, Description, Committee Coordinators Names Etc.)</td>
   </tr>
@@ -209,7 +204,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -220,7 +215,7 @@ The following people are expected to use the system
 ## User Story #0.06
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.6</th>
     <th></th>
   </tr>
   <tr>
@@ -242,7 +237,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -253,7 +248,7 @@ The following people are expected to use the system
 ## User Story #0.07
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.7</th>
     <th></th>
   </tr>
   <tr>
@@ -275,7 +270,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -286,7 +281,7 @@ The following people are expected to use the system
 ## User Story #0.08
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.8</th>
     <th></th>
   </tr>
   <tr>
@@ -308,7 +303,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -319,7 +314,7 @@ The following people are expected to use the system
 ## User Story #0.09
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.9</th>
     <th></th>
   </tr>
   <tr>
@@ -341,7 +336,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -352,7 +347,7 @@ The following people are expected to use the system
 ## User Story #0.10
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.10</th>
     <th></th>
   </tr>
   <tr>
@@ -376,7 +371,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -387,7 +382,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #0.11
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.11</th>
     <th></th>
   </tr>
   <tr>
@@ -409,7 +404,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -420,7 +415,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #0.12
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.12</th>
     <th></th>
   </tr>
   <tr>
@@ -454,7 +449,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #0.13
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.13</th>
     <th></th>
   </tr>
   <tr>
@@ -488,7 +483,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #0.14
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.14</th>
     <th></th>
   </tr>
   <tr>
@@ -510,7 +505,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -521,7 +516,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #0.15
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.15</th>
     <th></th>
   </tr>
   <tr>
@@ -543,7 +538,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -554,7 +549,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #0.16
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.16</th>
     <th></th>
   </tr>
   <tr>
@@ -576,7 +571,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -590,7 +585,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #1.01
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.17</th>
     <th></th>
   </tr>
   <tr>
@@ -612,7 +607,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -623,7 +618,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #1.02
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.18</th>
     <th></th>
   </tr>
   <tr>
@@ -645,7 +640,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -656,7 +651,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #1.03
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.19</th>
     <th></th>
   </tr>
   <tr>
@@ -678,7 +673,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -689,7 +684,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 ## User Story #1.04
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.20</th>
     <th></th>
   </tr>
   <tr>
@@ -711,13 +706,10 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
     <td>Unaccepted</td>
   </tr>
 </table>
-
-
-
