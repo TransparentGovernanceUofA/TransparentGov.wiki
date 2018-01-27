@@ -43,6 +43,10 @@ The following people are expected to use the system
 2. Non-functional: requirements detailing a quality of the system that is experienced as it is used.
 
 
+# MVP Requirements
+
+These user stories outline the MVP (minimum viable product), or the product in a state that could be turned over to the client and used as is. Therefore these user stories are a functional subset of the final features of the product, and will be completed before work on Secondary or Tertiary user stories begins.
+
 <table>
   <tr>
     <th>US.17</th>
@@ -411,7 +415,9 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 
 
 
-***
+# Secondary User Stories
+
+These user stories describe features that extend or compliment those that will be found in the MVP. The goal is to either have the ground laid to implement these features in a future development, or to have them almost or completely developed by the end of the project. But they will not be implemented until the MVP is viable.
 
 
 
@@ -530,7 +536,9 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 
 
 
-***
+# Tertiary User Stories
+
+These user stories describe features of the system that may be useful to keep in mind, but will not be implemented by the team at this time. This is useful for keeping track of which parts of the system need to be made extensible for future development.
 
 
 
