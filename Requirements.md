@@ -6,7 +6,9 @@ The University of Alberta hosts various standing GFC committees which discuss is
 
 # Storyboarding
 
-# Use Cases / User Stories
+# User Stories
+
+For this project we decided to use "User Stories" to help clarify and specify the requirements of the project. User stories are short descriptions of actions certain users will take to accomplish specific tasks. This way, if in the final deliverable product if those stories can be accomplished we know that the product requirements have been met. Please view the list of User Stories on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/User-Stories) page.
 
 # Technical Resources
 
