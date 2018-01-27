@@ -45,45 +45,12 @@ The following people are expected to use the system
 
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.17</th>
     <th></th>
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen I want to be presented with a list of predefined searches so that I can answer questions without knowing what is available to me yet.</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Citizen</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>Secondary</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Unaccepted</td>
-  </tr>
-</table>
-
-
-<table>
-  <tr>
-    <th>US.2</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As a Member I want to be able to search the full text of all PDFs so that I can find topics that are mentioned anywhere in a document.</td>
+    <td>As a Member I want to be able to perform a basic search (containing only 1 key phrase) in less than 5 seconds so that I can find PDFs I need before a meeting begins.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -108,19 +75,18 @@ The following people are expected to use the system
   </tr>
 </table>
 
-
 <table>
   <tr>
-    <th>US.3</th>
+    <th>US.18</th>
     <th></th>
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen I want to see a visualization of topics so that I can understand which topics are important or are currently being discussed.</td>
+    <td>As a Citizen or Member I want to perform an advanced search (containing several key phrases) in less than 10 seconds so that I can get PDFs that match a very specific set of criteria.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -133,7 +99,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Tertiary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -141,19 +107,18 @@ The following people are expected to use the system
   </tr>
 </table>
 
-
 <table>
   <tr>
-    <th>US.4</th>
+    <th>US.19</th>
     <th></th>
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen I want to see a visualization of committees and participants so that I can see who is in charge of certain issues.</td>
+    <td>As a Citizen or Member I want to have complete documentation of the search functionalities or query language so that I can learn what I can do to have better searches.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen</td>
+    <td>Citizen, Member</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -166,7 +131,7 @@ The following people are expected to use the system
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Tertiary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -208,6 +173,72 @@ The following people are expected to use the system
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th>US.20</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As a Citizen or Member I want to be able to access the system from a mobile device presented in a mobile-friendly format so that it is more user-friendly.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Citizen, Member</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Unaccepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.2</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As a Member I want to be able to search the full text of all PDFs so that I can find topics that are mentioned anywhere in a document.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Member</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Unaccepted</td>
+  </tr>
+</table>
+
+
+
 
 <table>
   <tr>
@@ -240,40 +271,6 @@ The following people are expected to use the system
     <td>Unaccepted</td>
   </tr>
 </table>
-
-
-<table>
-  <tr>
-    <th>US.7</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As an Admin I want to be able to set viewing permissions on a PDF so that I can control if a PDF can be seen by only members or by members and the public.</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Admin</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>Tertiary</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Unaccepted</td>
-  </tr>
-</table>
-
 
 <table>
   <tr>
@@ -408,6 +405,22 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
+
+
+
+
+
+
+***
+
+
+
+
+
+
+
+
+
 <table>
   <tr>
     <th>US.12</th>
@@ -473,6 +486,63 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
     <td>Unaccepted</td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <th>US.1</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As a Citizen I want to be presented with a list of predefined searches so that I can answer questions without knowing what is available to me yet.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Citizen</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>Secondary</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Unaccepted</td>
+  </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+***
+
+
+
+
+
+
+
+
+
+
+
+
 
 <table>
   <tr>
@@ -570,19 +640,18 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
 </table>
 
-
 <table>
   <tr>
-    <th>US.17</th>
+    <th>US.3</th>
     <th></th>
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Member I want to be able to perform a basic search (containing only 1 key phrase) in less than 5 seconds so that I can find PDFs I need before a meeting begins.</td>
+    <td>As a Citizen I want to see a visualization of topics so that I can understand which topics are important or are currently being discussed.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Member</td>
+    <td>Citizen</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -595,7 +664,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>MVP</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -605,16 +674,16 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 
 <table>
   <tr>
-    <th>US.18</th>
+    <th>US.7</th>
     <th></th>
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to perform an advanced search (containing several key phrases) in less than 10 seconds so that I can get PDFs that match a very specific set of criteria.</td>
+    <td>As an Admin I want to be able to set viewing permissions on a PDF so that I can control if a PDF can be seen by only members or by members and the public.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen, Member</td>
+    <td>Admin</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -627,7 +696,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>MVP</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -637,16 +706,16 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 
 <table>
   <tr>
-    <th>US.19</th>
+    <th>US.4</th>
     <th></th>
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to have complete documentation of the search functionalities or query language so that I can learn what I can do to have better searches.</td>
+    <td>As a Citizen I want to see a visualization of committees and participants so that I can see who is in charge of certain issues.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
-    <td>Citizen, Member</td>
+    <td>Citizen</td>
   </tr>
   <tr>
     <td>Tests</td>
@@ -659,39 +728,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>MVP</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Unaccepted</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th>US.20</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As a Citizen or Member I want to be able to access the system from a mobile device presented in a mobile-friendly format so that it is more user-friendly.</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Citizen, Member</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>MVP</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
