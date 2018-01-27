@@ -2,7 +2,7 @@
 * Records
   * [Meeting Minutes](Meeting-Minutes)
 * Sprint 1
-  * [Requirements](Requirements)
+  * [Requirements Document](Requirements)
     * [User Stories](User-Stories)
     * [Use Cases](Use-Cases)
   * [Mockup](Interface-Mockup)
