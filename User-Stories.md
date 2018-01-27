@@ -145,6 +145,70 @@ These user stories outline the MVP (minimum viable product), or the product in a
 
 <table>
   <tr>
+    <th>US.21</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As a Citizen or Member I want to be guided through a complex search so that I can learn to use the more advanced features of the search</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Citizen, Member</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Unaccepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.22</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As a Citizen I want to see a short visualization of mention frequency when I perform a search so that I can understand when a topic has gone stale or if it is currently highly mentioned.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Citizen</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Unaccepted</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <th>US.5</th>
     <th></th>
   </tr>
