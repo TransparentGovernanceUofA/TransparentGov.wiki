@@ -28,7 +28,7 @@ Detailed user stories go here using the following template:
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted -> Accepted -> In Progress -> In Review -> Completed</td>
+    <td>Proposed -> Accepted -> In Progress -> In Review -> Completed</td>
   </tr>
 </table>
 
@@ -45,8 +45,238 @@ The following people are expected to use the system
 
 # MVP Requirements
 
-These user stories outline the MVP (minimum viable product), or the product in a state that could be turned over to the client and used as is. Therefore these user stories are a functional subset of the final features of the product, and will be completed before work on Secondary or Tertiary user stories begins.
+These user stories outline the MVP (minimum viable product), or the product in a state that could be turned over to the client and used as is. Therefore these user stories are a functional subset of the final features of the product, and will be completed before work on Secondary or Tertiary user stories begins. These requirements are organized according to the following envisioned process: Data Ingestion, Data Analysis, Data Presentation
 
+## Ingestion
+
+<table>
+  <tr>
+    <th>US.23</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to be able to provide an updated dump of data from our Sharepoint system (that matches the same schema as the original dump), and have the system automatically update its information, so that I can avoid manually updating the system.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.24</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to be able to provide a set of new PDFs, and have the system automatically scrape new text and update its information, so that I can avoid manually updating the system.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.25</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to be able to provide a set of new PDFs, and have the system automatically scrape new text and update its information, so that I can avoid manually updating the system.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+## Analysis
+
+<table>
+  <tr>
+    <th>US.26</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to have the system automatically detect new entities from structured data so that I can easily update the system's knowledge.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.27</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to have the system automatically detect new information about entities from unstructured (or scraped) data so that I can easily update the system's knowledge.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.28</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to have the system automatically detect new and previously known topics from any text it is fed so that they can be later analyzed or organized.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.29</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to have the system automatically detect link topics or entities to any text that mentions them, so that they can be later recalled.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+
+## Presentation
 <table>
   <tr>
     <th>US.17</th>
@@ -75,7 +305,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -107,7 +337,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -139,7 +369,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -171,7 +401,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -203,7 +433,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -214,8 +444,8 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to view the key information about the entity presented in a box to the right of search results if the search matches an entity.
-(eg1. Member - Name, Role, Term Start, Term End, Status, Email Address, Faculty, Job Title, committees sits on etc. 
+    <td>As a Citizen or Member I want to view the key information about a searched entity so that I can learn about one quickly without making a lot of searches.
+<br>(eg1. Member - Name, Role, Term Start, Term End, Status, Email Address, Faculty, Job Title, committees sits on etc. 
   eg2: Committee - Name, Committee ID, Description, Committee Coordinators Names Etc.)</td>
   </tr>
   <tr>
@@ -237,7 +467,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -269,7 +499,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -301,12 +531,9 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
-
-
-
 
 <table>
   <tr>
@@ -315,7 +542,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Story</td>
-    <td>As an Admin I want to be able to add, edit or remove PDFs so that I can control what information is accessible to the public.</td>
+    <td>As an Admin I want to be able to edit or remove PDFs so that I can control what information is accessible to the public.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -336,7 +563,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -368,7 +595,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -401,7 +628,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -436,7 +663,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -469,7 +696,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -520,7 +747,7 @@ These user stories describe features that extend or compliment those that will b
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -553,7 +780,7 @@ These user stories describe features that extend or compliment those that will b
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -585,7 +812,7 @@ These user stories describe features that extend or compliment those that will b
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -644,7 +871,7 @@ These user stories describe features of the system that may be useful to keep in
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -676,7 +903,7 @@ These user stories describe features of the system that may be useful to keep in
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -708,7 +935,7 @@ These user stories describe features of the system that may be useful to keep in
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -740,7 +967,7 @@ These user stories describe features of the system that may be useful to keep in
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -772,7 +999,7 @@ These user stories describe features of the system that may be useful to keep in
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
 
@@ -804,6 +1031,6 @@ These user stories describe features of the system that may be useful to keep in
   </tr>
   <tr>
     <td>Status</td>
-    <td>Unaccepted</td>
+    <td>Proposed</td>
   </tr>
 </table>
