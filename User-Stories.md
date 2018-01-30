@@ -49,6 +49,67 @@ These user stories outline the MVP (minimum viable product), or the product in a
 
 ## Ingestion
 
+<table>
+  <tr>
+    <th>US.30</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want the system to operate using data obtained from a Sharepoint data dump so that it is compatible with the current governance system. </td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Data from the Sharepoint Excel dump is present in the resulting application's database</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.31</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want the system to operate using data obtained from PDF documents uploaded to the governance website so that these documents can be served to visitors.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Can be demonstrated that a PDF uploaded to the website has it's data loaded into the resulting application's database</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
 
 
 ## Analysis
