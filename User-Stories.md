@@ -49,101 +49,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
 
 ## Ingestion
 
-<table>
-  <tr>
-    <th>US.23</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As an Admin I want to be able to provide an updated dump of data from our Sharepoint system (that matches the same schema as the original dump), and have the system automatically update its information, so that I can avoid manually updating the system.</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Admin</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>MVP</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Proposed</td>
-  </tr>
-</table>
 
-<table>
-  <tr>
-    <th>US.24</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As an Admin I want to be able to provide a set of new PDFs, and have the system automatically scrape new text and update its information, so that I can avoid manually updating the system.</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Admin</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>MVP</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Proposed</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th>US.25</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As an Admin I want to be able to provide a set of new PDFs, and have the system automatically scrape new text and update its information, so that I can avoid manually updating the system.</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Admin</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>MVP</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Proposed</td>
-  </tr>
-</table>
 
 ## Analysis
 
@@ -1028,6 +934,105 @@ These user stories describe features of the system that may be useful to keep in
   <tr>
     <td>Priority</td>
     <td>Tertiary</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+
+US.23, US.24 and US.24 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
+
+<table>
+  <tr>
+    <th>US.23</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to be able to provide an updated dump of data from our Sharepoint system (that matches the same schema as the original dump), and have the system automatically update its information, so that I can avoid manually updating the system.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.24</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to be able to provide a set of new PDFs, and have the system automatically scrape new text and update its information, so that I can avoid manually updating the system.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.25</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to be able to provide a set of new PDFs, and have the system automatically scrape new text and update its information, so that I can avoid manually updating the system.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
