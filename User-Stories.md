@@ -46,7 +46,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.30</th>
+    <th>US.1</th>
     <th></th>
   </tr>
   <tr>
@@ -77,7 +77,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.31</th>
+    <th>US.2</th>
     <th></th>
   </tr>
   <tr>
@@ -111,7 +111,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.26</th>
+    <th>US.3</th>
     <th></th>
   </tr>
   <tr>
@@ -142,7 +142,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.27</th>
+    <th>US.4</th>
     <th></th>
   </tr>
   <tr>
@@ -174,7 +174,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.28</th>
+    <th>US.5</th>
     <th></th>
   </tr>
   <tr>
@@ -206,7 +206,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.29</th>
+    <th>US.6</th>
     <th></th>
   </tr>
   <tr>
@@ -240,7 +240,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 ## Presentation
 <table>
   <tr>
-    <th>US.17</th>
+    <th>US.7</th>
     <th></th>
   </tr>
   <tr>
@@ -272,12 +272,12 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.18</th>
+    <th>US.8</th>
     <th></th>
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to perform an advanced search (containing up to 7 key words) in less than 5 seconds so that I can get PDFs that match a very specific set of criteria.</td>
+    <td>As a Citizen or Member I want to perform an advanced search (containing up to 7 key words or filters) in less than 5 seconds so that I can get PDFs that match a very specific set of criteria.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -288,7 +288,8 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>
       <ul>
         <li>AC.1 - Enter a 7 search term key phrase and press search, results should appear in less than 2 seconds</li>
-        <li>AC.2 - Try an advanced search with very short or very long key words.</li>
+        <li>AC.2 - Try an advanced search with very short or very long key words</li>
+        <li>AC.3 - Try an advanced search with multiple filters and multiple key words (7 total)</li>
       </ul>
     </td>
   </tr>
@@ -304,7 +305,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.19</th>
+    <th>US.9</th>
     <th></th>
   </tr>
   <tr>
@@ -336,7 +337,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.21</th>
+    <th>US.10</th>
     <th></th>
   </tr>
   <tr>
@@ -368,7 +369,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.22</th>
+    <th>US.11</th>
     <th></th>
   </tr>
   <tr>
@@ -400,7 +401,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.20</th>
+    <th>US.12</th>
     <th></th>
   </tr>
   <tr>
@@ -433,7 +434,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.2</th>
+    <th>US.13</th>
     <th></th>
   </tr>
   <tr>
@@ -467,7 +468,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.8</th>
+    <th>US.14</th>
     <th></th>
   </tr>
   <tr>
@@ -499,7 +500,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.9</th>
+    <th>US.15</th>
     <th></th>
   </tr>
   <tr>
@@ -532,7 +533,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
 
 <table>
   <tr>
-    <th>US.10</th>
+    <th>US.16</th>
     <th></th>
   </tr>
   <tr>
@@ -567,7 +568,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 
 <table>
   <tr>
-    <th>US.11</th>
+    <th>US.17</th>
     <th></th>
   </tr>
   <tr>
@@ -623,7 +624,7 @@ These user stories describe features that extend or compliment those that will b
 
 <table>
   <tr>
-    <th>US.13</th>
+    <th>US.18</th>
     <th></th>
   </tr>
   <tr>
@@ -656,7 +657,7 @@ These user stories describe features that extend or compliment those that will b
 
 <table>
   <tr>
-    <th>US.1</th>
+    <th>US.19</th>
     <th></th>
   </tr>
   <tr>
@@ -715,7 +716,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.14</th>
+    <th>US.20</th>
     <th></th>
   </tr>
   <tr>
@@ -746,7 +747,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.15</th>
+    <th>US.21</th>
     <th></th>
   </tr>
   <tr>
@@ -777,7 +778,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.16</th>
+    <th>US.22</th>
     <th></th>
   </tr>
   <tr>
@@ -808,7 +809,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.3</th>
+    <th>US.23</th>
     <th></th>
   </tr>
   <tr>
@@ -839,7 +840,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.7</th>
+    <th>US.24</th>
     <th></th>
   </tr>
   <tr>
@@ -870,7 +871,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.4</th>
+    <th>US.25</th>
     <th></th>
   </tr>
   <tr>
@@ -900,11 +901,11 @@ These user stories describe features of the system that may be useful to keep in
 </table>
 
 
-US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
+US.26, US.27, US.28, and US.29 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
 
 <table>
   <tr>
-    <th>US.23</th>
+    <th>US.26</th>
     <th></th>
   </tr>
   <tr>
@@ -935,7 +936,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
 
 <table>
   <tr>
-    <th>US.24</th>
+    <th>US.27</th>
     <th></th>
   </tr>
   <tr>
@@ -966,7 +967,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
 
 <table>
   <tr>
-    <th>US.25</th>
+    <th>US.28</th>
     <th></th>
   </tr>
   <tr>
@@ -997,7 +998,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
 
 <table>
   <tr>
-    <th>US.6</th>
+    <th>US.29</th>
     <th></th>
   </tr>
   <tr>
@@ -1026,11 +1027,11 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
   </tr>
 </table>
 
-US.5 was moved to tertiary as the knowledge graph feature was deemed interesting, but ultimately too much specific effort for this edition of the product
+US.30 was moved to tertiary as the knowledge graph feature was deemed interesting, but ultimately too much specific effort for this edition of the product
 
 <table>
   <tr>
-    <th>US.5</th>
+    <th>US.30</th>
     <th></th>
   </tr>
   <tr>
