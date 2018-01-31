@@ -9,6 +9,8 @@ Additionally, a secondary objective is to add a system that will scan these minu
 # Project Glossary
 
 # Storyboarding
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram_Sprint1.png)
+
 
 # User Stories
 
