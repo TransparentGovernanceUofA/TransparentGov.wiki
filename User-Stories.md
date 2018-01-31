@@ -38,14 +38,9 @@ The following people are expected to use the system
 2. Member: A member of any of the governing boards, produces the records, is expected to have intermediate technical ability and inherent knowledge of the types and topics of records available.
 3. Admin: A user that administers and controls the backend of the system
 
-## Requirements Types
-1. Functional: requirements detailing a feature of the system that can be used to obtain a goal
-2. Non-functional: requirements detailing a quality of the system that is experienced as it is used.
-
-
 # MVP Requirements
 
-These user stories outline the MVP (minimum viable product), or the product in a state that could be turned over to the client and used as is. Therefore these user stories are a functional subset of the final features of the product, and will be completed before work on Secondary or Tertiary user stories begins. These requirements are organized according to the following envisioned process: Data Ingestion, Data Analysis, Data Presentation
+The following user stories outline the MVP (minimum viable product), or the product in a state that could be turned over to the client and used as is. Therefore these user stories are a functional subset of the final features of the product, and will be completed before work on Secondary or Tertiary user stories begins. These requirements are organized according to the following envisioned process: Data Ingestion, Data Analysis, Data Presentation
 
 ## Ingestion
 
@@ -97,7 +92,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Can be demonstrated that a PDF uploaded to the website has it's data loaded into the resulting application's database</li>
+        <li>AC.1 - Can be demonstrated that a PDF uploaded to the website has had it's data loaded into the resulting application's database</li>
       </ul>
     </td>
   </tr>
@@ -132,7 +127,6 @@ These user stories outline the MVP (minimum viable product), or the product in a
     <td>
       <ul>
         <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
       </ul>
     </td>
   </tr>
@@ -153,7 +147,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Story</td>
-    <td>As an Admin I want to have the system automatically detect new information about entities from unstructured (or scraped) data so that I can easily update the system's knowledge.</td>
+    <td>As an Admin I want to have the system process text and discover new key words (topics) it contains so that I can return search results looking for those words</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -163,8 +157,8 @@ These user stories outline the MVP (minimum viable product), or the product in a
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - The system is able to identify at least 1 topic of discussion for each paragraph in a PDF.</li>
+        <li>AC.2 - The system does not identify meaningless words, such as connectives ('and', 'or') or adjectives/adverbs, as topics.</li>
       </ul>
     </td>
   </tr>
@@ -185,7 +179,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Story</td>
-    <td>As an Admin I want to have the system automatically detect new and previously known topics from any text it is fed so that they can be later analyzed or organized.</td>
+    <td>As an Admin I want to have the system automatically detect known topics from any text it is fed so that they can be later analyzed or organized.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -195,8 +189,8 @@ These user stories outline the MVP (minimum viable product), or the product in a
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - Names of individuals from the GFC committees are extracted and linked to a block of text containing those names</li>
+        <li>AC.2 - Text naming any GFC committee is identified as a key word</li>
       </ul>
     </td>
   </tr>
@@ -217,7 +211,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Story</td>
-    <td>As an Admin I want to have the system automatically detect link topics or entities to any text that mentions them, so that they can be later recalled.</td>
+    <td>As an Admin I want to have the system automatically link topics or entities to any text that mentions them, so that they can be later recalled.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -227,8 +221,8 @@ These user stories outline the MVP (minimum viable product), or the product in a
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - A paragraph on one subject can be used to find a paragraph on the same subject from a different PDF</li>
+        <li>AC.2 - Should be able to demonstrate a search for one key word returning results mentioning that key word from different sources</li>
       </ul>
     </td>
   </tr>
@@ -251,7 +245,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Member I want to be able to perform a basic search (containing only 1 key phrase) in less than 5 seconds so that I can find PDFs I need before a meeting begins.</td>
+    <td>As a Member I want to be able to perform a basic search (containing only 1 key word) in less than 2 seconds so that I can find PDFs I need before a meeting begins.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -261,8 +255,8 @@ These user stories outline the MVP (minimum viable product), or the product in a
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - Enter a basic search term key phrase and press search, results should appear in less than 2 seconds</li>
+        <li>AC.2 - Try a basic search with a very short or very long key word.</li>
       </ul>
     </td>
   </tr>
@@ -283,7 +277,7 @@ These user stories outline the MVP (minimum viable product), or the product in a
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to perform an advanced search (containing several key phrases) in less than 10 seconds so that I can get PDFs that match a very specific set of criteria.</td>
+    <td>As a Citizen or Member I want to perform an advanced search (containing up to 7 key words) in less than 5 seconds so that I can get PDFs that match a very specific set of criteria.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -293,8 +287,8 @@ These user stories outline the MVP (minimum viable product), or the product in a
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - Enter a 7 search term key phrase and press search, results should appear in less than 2 seconds</li>
+        <li>AC.2 - Try an advanced search with very short or very long key words.</li>
       </ul>
     </td>
   </tr>
@@ -325,8 +319,8 @@ These user stories outline the MVP (minimum viable product), or the product in a
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - Page exists on the final website outlining the language that can be used to make a specific search</li>
+        <li>AC.2 - Page contains all possible search functionalities or, if too large, the 5 most useful functions and a link to more complete documentation</li>
       </ul>
     </td>
   </tr>
