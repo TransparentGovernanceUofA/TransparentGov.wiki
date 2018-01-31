@@ -320,7 +320,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>
       <ul>
         <li>AC.1 - Page exists on the final website outlining the language that can be used to make a specific search</li>
-        <li>AC.2 - Page contains all possible search functionalities or, if too large, the 5 most useful functions and a link to more complete documentation</li>
+        <li>AC.2 - Page contains all possible search functionalities or, if too large, at least 5 functions and a link to more complete documentation</li>
       </ul>
     </td>
   </tr>
@@ -351,8 +351,8 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - A page exists with tools to help build a query</li>
+        <li>AC.2 - The query builder tool permits access to all of the entity types in the database</li>
       </ul>
     </td>
   </tr>
@@ -373,7 +373,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen I want to see a short visualization of mention frequency when I perform a search so that I can understand when a topic has gone stale or if it is currently highly mentioned.</td>
+    <td>As a Citizen I want to see an interactive visualization of mention frequency when I perform a search so that I can understand when a topic has gone stale or if it is currently highly mentioned.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -383,42 +383,8 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>MVP</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Proposed</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th>US.5</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As a Citizen or Member I want to view the key information about a searched entity so that I can learn about one quickly without making a lot of searches.
-<br>(eg1. Member - Name, Role, Term Start, Term End, Status, Email Address, Faculty, Job Title, committees sits on etc. 
-  eg2: Committee - Name, Committee ID, Description, Committee Coordinators Names Etc.)</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Citizen, Member</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - A search provides an automatic visulization of frequency of results</li>
+        <li>AC.2 - The visualization responds to user actions</li>
       </ul>
     </td>
   </tr>
@@ -449,8 +415,9 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - The system is accessible from a modern android or iOS mobile phone</li>
+        <li>AC.2 - The search features return same results as on desktop</li>
+        <li>AC.3 - The visualizations are still available on the mobile version (though performance may not be as smooth)</li>
       </ul>
     </td>
   </tr>
@@ -481,40 +448,10 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>MVP</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Proposed</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th>US.6</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As an Admin I want to be able to edit or remove PDFs so that I can control what information is accessible to the public.</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Admin</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - Able to find exact matches to full sentences</li>
+        <li>AC.2 - Able to find matches to headers and footers of PDFs</li>
+        <li>AC.2 - Able to find matches to body paragraphs of PDFs</li>
+        <li>AC.2 - Able to find matches to text inside tables on PDFs</li>
       </ul>
     </td>
   </tr>
@@ -545,8 +482,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - A page or visualization exists that details a members' joined committees</li>
       </ul>
     </td>
   </tr>
@@ -578,8 +514,8 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - A search box is available on the front page</li>
+        <li>AC.2 - Submitting a search from this box has at least all search functionalities that are present anywhere else in site.</li>
       </ul>
     </td>
   </tr>
@@ -613,8 +549,8 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - Searching for a key word suggests similar key words in the data base if available</li>
+        <li>AC.2 - Searching for an individual or committee should suggest similar individuals or committees</li>
       </ul>
     </td>
   </tr>
@@ -646,8 +582,11 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - Words that do not match a standard english dictionary or keywords are suggested alternatives when searched</li>
+        <ul>
+          <li>AC.1.1 - 'comittee' should suggest to correct to 'committee' for example</li>
+        </ul>
+        <li>AC.2 - Suggestions should include non</li>
       </ul>
     </td>
   </tr>
@@ -997,7 +936,7 @@ These user stories describe features of the system that may be useful to keep in
 </table>
 
 
-US.23, US.24 and US.24 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
+US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
 
 <table>
   <tr>
@@ -1088,6 +1027,73 @@ US.23, US.24 and US.24 were made Tertiary as per outline with client that MVP fo
   <tr>
     <td>Priority</td>
     <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.6</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to be able to edit or remove PDFs so that I can control what information is accessible to the public.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.2 - Acceptance test 2</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+US.5 was moved to tertiary as the knowledge graph feature was deemed interesting, but ultimately too much specific effort for this edition of the product
+
+<table>
+  <tr>
+    <th>US.5</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As a Citizen or Member I want to view the key information about a searched entity so that I can learn about one quickly without making a lot of searches.
+<br>(eg1. Member - Name, Role, Term Start, Term End, Status, Email Address, Faculty, Job Title, committees sits on etc. 
+  eg2: Committee - Name, Committee ID, Description, Committee Coordinators Names Etc.)</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Citizen, Member</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - NA</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
