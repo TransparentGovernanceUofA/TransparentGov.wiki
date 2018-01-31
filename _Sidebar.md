@@ -8,6 +8,6 @@
     * [Storyboarding](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Requirements#storyboarding)
     * User Stories/Use Cases
       * [User Stories](User-Stories)
-    * UML(https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Requirements#UML)
+    * [UML](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Requirements#UML)
     * [Technical Resources](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Requirements#technical-resources)
     * [Similar Products](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Requirements#similar-products)
