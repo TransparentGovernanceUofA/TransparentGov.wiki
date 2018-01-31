@@ -8,7 +8,23 @@ Additionally, a secondary objective is to add a system that will scan these minu
 
 
 # Project Glossary
+**Citizen:** A citizen is anyone who uses the services provided by the application. The citizen is able to perform queries and view it's results. Citizens may have limited knowledge as to what data they can find.  
 
+**Admin:** An admin is anyone who has control of the back end of the application. The admin has the ability to add or remove information that can be queried by a citizen. 
+
+**Member:** A member is anyone who belongs to any governing board or produces the documents. A member is also a citizen, but has inherent knowledge of what can be found through the application.
+
+**Sharepoint:** Repository of all raw data where data dumps originate from. Contains all governance information.
+
+**Data Dump:** Excel files created from Sharepoint. Data dumps contain information regarding committees, members, departments etc.
+
+**Entities:** Words or key phrases a system uses to recognize content.
+
+**Basic Search:** A 1 word search. Results of basic search returned in 2 seconds or less.
+
+**Advanced Search:** Up to a 7 word search. Results of advanced search returned in 5 seconds or less.
+
+**Interactive Visualization:** Display of search results frequency that a citizen or member can interactive with.
 
 # Storyboarding
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram_Sprint1.png)
