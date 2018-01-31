@@ -116,7 +116,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
   <tr>
     <td>Story</td>
-    <td>As an Admin I want to have the system automatically detect new entities from structured data so that I can easily update the system's knowledge.</td>
+    <td>As an Admin I want to have the system automatically detect new entities from structured data so that it can easily update its system's knowledge.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -148,7 +148,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
   <tr>
     <td>Story</td>
-    <td>As an Admin I want to have the system process text (unstructured data) and discover new key words (topics) it contains so that I can return search results looking for those words</td>
+    <td>As an Admin I want to have the system process bodies of text (unstructured data) and discover new keywords (topics) it contains so that I can return search results looking for those words</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -246,7 +246,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Member I want to be able to perform a basic search (containing only 1 key word) in less than 2 seconds so that I can find PDFs I need before a meeting begins.</td>
+    <td>As a Member I want to be able to perform a basic search (containing only 1 keyword) in less than 2 seconds 98% of the time so that I can find PDFs I need before a meeting begins.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -278,7 +278,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to perform an advanced search (containing up to 7 key words or filters) in less than 5 seconds so that I can get PDFs that match a very specific set of criteria.</td>
+    <td>As a Citizen or Member I want to perform an advanced search (containing up to 7 key words or filters) in less than 5 seconds 98% of the time so that I can get PDFs that match a very specific set of criteria.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -539,9 +539,8 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to be able to see synonyms and related topics to my search term. 
-(eg1. ethics - moral, justice, human rights; 
-eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
+    <td>As a Citizen or Member I want to be able to see results that are related to the root word/derivative words of my search term so that I can find the exact topic anywhere in a document.
+(eg. ethics, ethical, ethically)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -551,14 +550,14 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Searching for a key word suggests similar key words in the data base if available</li>
-        <li>AC.2 - Searching for an individual or committee should suggest similar individuals or committees</li>
+        <li>AC.1 - A search for 'ethics' returns results from 'ethical'</li>
+        <li>AC.1 - A search for 'diverse' returns results from 'diversity'</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>MVP</td>
+    <td>Secondary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -623,6 +622,8 @@ These user stories describe features that extend or compliment those that will b
 
 
 
+
+
 <table>
   <tr>
     <th>US.18</th>
@@ -630,8 +631,9 @@ These user stories describe features that extend or compliment those that will b
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to be able to see results that are related to the root word/derivative words of my search term so that I can find the exact topic anywhere in a document.
-(eg. ethics, ethical, ethically)</td>
+    <td>As a Citizen or Member I want to be able to see synonyms and related topics to my search term. 
+(eg1. ethics - moral, justice, human rights; 
+eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -641,14 +643,14 @@ These user stories describe features that extend or compliment those that will b
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - A search for 'ethics' returns results from 'ethical'</li>
-        <li>AC.1 - A search for 'diverse' returns results from 'diversity'</li>
+        <li>AC.1 - Searching for a key word suggests similar key words in the data base if available</li>
+        <li>AC.2 - Searching for an individual or committee should suggest similar individuals or committees</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td>Priority</td>
-    <td>Secondary</td>
+    <td>MVP</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -815,7 +817,7 @@ These user stories describe features of the system that may be useful to keep in
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen I want to see a visualization of topics so that I can understand which topics are important or are currently being discussed.</td>
+    <td>As a Citizen I want to see a visualization of the frequency at which topics are mentioned so that I can understand which topics are important or are currently being discussed.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -877,7 +879,7 @@ These user stories describe features of the system that may be useful to keep in
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen I want to see a visualization of committees and participants so that I can see who is in charge of certain issues.</td>
+    <td>As a Citizen I want to see a visualization of committees and participants so that I can see who is in charge of/involved in certain issues.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
@@ -902,7 +904,7 @@ These user stories describe features of the system that may be useful to keep in
 </table>
 
 
-US.26, US.27, US.28, and US.29 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
+US.26, US.27, and US.28 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
 
 <table>
   <tr>
@@ -973,37 +975,6 @@ US.26, US.27, US.28, and US.29 were made Tertiary as per outline with client tha
   </tr>
   <tr>
     <td>Story</td>
-    <td>As an Admin I want to be able to provide a set of new PDFs, and have the system automatically scrape new text and update its information, so that I can avoid manually updating the system.</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Admin</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - NA</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>Tertiary</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Proposed</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th>US.29</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
     <td>As an Admin I want to be able to edit or remove PDFs so that I can control what information is accessible to the public.</td>
   </tr>
   <tr>
@@ -1028,11 +999,11 @@ US.26, US.27, US.28, and US.29 were made Tertiary as per outline with client tha
   </tr>
 </table>
 
-US.30 was moved to tertiary as the knowledge graph feature was deemed interesting, but ultimately too much specific effort for this edition of the product
+US.29 was moved to tertiary as the knowledge graph feature was deemed interesting, but ultimately too much specific effort for this edition of the product
 
 <table>
   <tr>
-    <th>US.30</th>
+    <th>US.29</th>
     <th></th>
   </tr>
   <tr>
