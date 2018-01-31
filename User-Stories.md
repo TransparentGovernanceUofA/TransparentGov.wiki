@@ -127,7 +127,38 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>
       <ul>
         <li>AC.1 - Demonstration that a person located in the structured data dump is found and labeled as such in the system database</li>
-        <li>AC.1 - Demonstration that a committee located in the structured data dump is found and labeled as such in the system database</li>
+        <li>AC.2 - Demonstration that a committee located in the structured data dump is found and labeled as such in the system database</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.3.1</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As an Admin I want to have the system automatically detect meeting topics from structured data so that it can easily update its system's knowledge.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Admin</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - Demonstration that a meeting topics are found in the system database from a specific meeting.</li>
       </ul>
     </td>
   </tr>
@@ -551,7 +582,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>
       <ul>
         <li>AC.1 - A search for 'ethics' returns results from 'ethical'</li>
-        <li>AC.1 - A search for 'diverse' returns results from 'diversity'</li>
+        <li>AC.2 - A search for 'diverse' returns results from 'diversity'</li>
       </ul>
     </td>
   </tr>
@@ -601,6 +632,68 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
 </table>
 
+<table>
+  <tr>
+    <th>US.18</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As a Citizen or Member I want the search tool to resemble other search tools so that it builds off of previous user experiences in search.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Citizen, Member</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - 70% of newly introduced users know within 5 seconds where to go to start searching.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>US.19</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Story</td>
+    <td>As a Citizen or Member I want the Graphical User Interface to be attractive and intuitive to encourage users to get involved and use the tool.</td>
+  </tr>
+  <tr>
+    <td>Involved Actors</td>
+    <td>Citizen, Member</td>
+  </tr>
+  <tr>
+    <td>Tests</td>
+    <td>
+      <ul>
+        <li>AC.1 - 70% of first time users, when tasked with searching for a person, should be able to complete the search within 3 tries.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Priority</td>
+    <td>MVP</td>
+  </tr>
+  <tr>
+    <td>Status</td>
+    <td>Proposed</td>
+  </tr>
+</table>
+
 
 
 
@@ -626,7 +719,7 @@ These user stories describe features that extend or compliment those that will b
 
 <table>
   <tr>
-    <th>US.18</th>
+    <th>US.20</th>
     <th></th>
   </tr>
   <tr>
@@ -660,7 +753,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 
 <table>
   <tr>
-    <th>US.19</th>
+    <th>US.21</th>
     <th></th>
   </tr>
   <tr>
@@ -719,7 +812,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.20</th>
+    <th>US.22</th>
     <th></th>
   </tr>
   <tr>
@@ -750,7 +843,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.21</th>
+    <th>US.23</th>
     <th></th>
   </tr>
   <tr>
@@ -781,7 +874,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.22</th>
+    <th>US.24</th>
     <th></th>
   </tr>
   <tr>
@@ -812,7 +905,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.23</th>
+    <th>US.25</th>
     <th></th>
   </tr>
   <tr>
@@ -843,7 +936,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.24</th>
+    <th>US.26</th>
     <th></th>
   </tr>
   <tr>
@@ -874,7 +967,7 @@ These user stories describe features of the system that may be useful to keep in
 
 <table>
   <tr>
-    <th>US.25</th>
+    <th>US.27</th>
     <th></th>
   </tr>
   <tr>
@@ -904,11 +997,11 @@ These user stories describe features of the system that may be useful to keep in
 </table>
 
 
-US.26, US.27, and US.28 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
+US.38, US.29, and US.30 were made Tertiary as per outline with client that MVP for this project should focus on exploring possible outcomes, not being an easily managed system.
 
 <table>
   <tr>
-    <th>US.26</th>
+    <th>US.28</th>
     <th></th>
   </tr>
   <tr>
@@ -939,7 +1032,7 @@ US.26, US.27, and US.28 were made Tertiary as per outline with client that MVP f
 
 <table>
   <tr>
-    <th>US.27</th>
+    <th>US.29</th>
     <th></th>
   </tr>
   <tr>
@@ -970,7 +1063,7 @@ US.26, US.27, and US.28 were made Tertiary as per outline with client that MVP f
 
 <table>
   <tr>
-    <th>US.28</th>
+    <th>US.30</th>
     <th></th>
   </tr>
   <tr>
@@ -999,11 +1092,11 @@ US.26, US.27, and US.28 were made Tertiary as per outline with client that MVP f
   </tr>
 </table>
 
-US.29 was moved to tertiary as the knowledge graph feature was deemed interesting, but ultimately too much specific effort for this edition of the product
+US.31 was moved to tertiary as the knowledge graph feature was deemed interesting, but ultimately too much specific effort for this edition of the product
 
 <table>
   <tr>
-    <th>US.29</th>
+    <th>US.31</th>
     <th></th>
   </tr>
   <tr>
