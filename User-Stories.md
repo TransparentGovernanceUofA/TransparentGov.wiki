@@ -618,38 +618,8 @@ These user stories describe features that extend or compliment those that will b
 
 
 
-<table>
-  <tr>
-    <th>US.12</th>
-    <th></th>
-  </tr>
-  <tr>
-    <td>Story</td>
-    <td>As a Citizen or Member I want to compensate for common input typing errors so that I can find the correct topics from any document. 
-(eg: plant - did you mean planet)</td>
-  </tr>
-  <tr>
-    <td>Involved Actors</td>
-    <td>Citizen, Member</td>
-  </tr>
-  <tr>
-    <td>Tests</td>
-    <td>
-      <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>Priority</td>
-    <td>Secondary</td>
-  </tr>
-  <tr>
-    <td>Status</td>
-    <td>Proposed</td>
-  </tr>
-</table>
+
+
 
 <table>
   <tr>
@@ -669,8 +639,8 @@ These user stories describe features that extend or compliment those that will b
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - A search for 'ethics' returns results from 'ethical'</li>
+        <li>AC.1 - A search for 'diverse' returns results from 'diversity'</li>
       </ul>
     </td>
   </tr>
@@ -701,8 +671,8 @@ These user stories describe features that extend or compliment those that will b
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - A page exists in the final product with predefined searches available</li>
+        <li>AC.2 - At least 4 searches are phrased as questions that can be answered by their search results</li>
       </ul>
     </td>
   </tr>
@@ -760,8 +730,7 @@ These user stories describe features of the system that may be useful to keep in
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -792,8 +761,7 @@ These user stories describe features of the system that may be useful to keep in
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -824,8 +792,7 @@ These user stories describe features of the system that may be useful to keep in
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -856,8 +823,7 @@ These user stories describe features of the system that may be useful to keep in
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -888,8 +854,7 @@ These user stories describe features of the system that may be useful to keep in
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -920,8 +885,7 @@ These user stories describe features of the system that may be useful to keep in
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -955,8 +919,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -987,8 +950,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -1019,8 +981,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
@@ -1051,8 +1012,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
-        <li>AC.2 - Acceptance test 2</li>
+        <li>AC.1 - NA</li>
       </ul>
     </td>
   </tr>
