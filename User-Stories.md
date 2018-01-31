@@ -582,11 +582,11 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Words that do not match a standard english dictionary or keywords are suggested alternatives when searched</li>
+        <li>AC.1 - Words that do not match a standard english dictionary or keywords are suggested alternatives from these sources when searched</li>
         <ul>
           <li>AC.1.1 - 'comittee' should suggest to correct to 'committee' for example</li>
         </ul>
-        <li>AC.2 - Suggestions should include non</li>
+        <li>AC.2 - Suggestions include key words that are not in the standard english dictionary </li>
       </ul>
     </td>
   </tr>
@@ -962,7 +962,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
   </tr>
   <tr>
     <td>Priority</td>
-    <td>MVP</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -994,7 +994,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
   </tr>
   <tr>
     <td>Priority</td>
-    <td>MVP</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -1026,7 +1026,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
   </tr>
   <tr>
     <td>Priority</td>
-    <td>MVP</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
@@ -1058,7 +1058,7 @@ US.23, US.24, US.24, and US.6 were made Tertiary as per outline with client that
   </tr>
   <tr>
     <td>Priority</td>
-    <td>MVP</td>
+    <td>Tertiary</td>
   </tr>
   <tr>
     <td>Status</td>
