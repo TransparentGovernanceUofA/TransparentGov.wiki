@@ -126,7 +126,8 @@ The following user stories outline the MVP (minimum viable product), or the prod
     <td>Tests</td>
     <td>
       <ul>
-        <li>AC.1 - Acceptance test 1</li>
+        <li>AC.1 - Demonstration that a person located in the structured data dump is found and labeled as such in the system database</li>
+        <li>AC.1 - Demonstration that a committee located in the structured data dump is found and labeled as such in the system database</li>
       </ul>
     </td>
   </tr>
@@ -147,7 +148,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
   <tr>
     <td>Story</td>
-    <td>As an Admin I want to have the system process text and discover new key words (topics) it contains so that I can return search results looking for those words</td>
+    <td>As an Admin I want to have the system process text (unstructured data) and discover new key words (topics) it contains so that I can return search results looking for those words</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
