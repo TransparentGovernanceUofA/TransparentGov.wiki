@@ -14,7 +14,7 @@
     * [[High Level Design Diagram|Requirements#UML]]
     * [[Component Diagram|Requirements#UML]]
     * [[Class Diagram|Requirements#UML]]
-  * [Project Management](Proj-Manage)
+  * [Project Management](Project-Management)
     * [[Project Roles|Requirements#release-planning]]
     * [[Release Planning|Requirements#release-planning]]
       * [Gantt Chart](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Gantt-Chart)
