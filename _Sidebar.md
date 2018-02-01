@@ -11,12 +11,12 @@
     * [[Technical Resources|Requirements#technical-resources]]
     * [[Similar Products|Requirements#similar-products]]
   * [Software-Design Document](Software-Design)
-    * [[High Level Design Diagram|Requirements#UML]]
-    * [[Component Diagram|Requirements#UML]]
-    * [[Class Diagram|Requirements#UML]]
+    * [[High Level Design Diagram|Software-Design#UML]]
+    * [[Component Diagram|Software-Design#UML]]
+    * [[Class Diagram|Software-Design#UML]]
   * [Project Management](Project-Management)
-    * [[Project Roles|Requirements#release-planning]]
-    * [[Release Planning|Requirements#release-planning]]
+    * [[Project Roles|Project-Management#project-roles]]
+    * [[Release Planning|Project-Management#release-planning]]
       * [Gantt Chart](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Gantt-Chart)
 
 * Not Yet Developed
