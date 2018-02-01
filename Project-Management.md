@@ -15,6 +15,7 @@ The Project Management document outlines how the various tasks will be completed
 # Release Planning
 
 ### [[Gantt Chart|Gantt-Chart]]
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/gantt_chart_with_details.png)
 
 ### Timeline of Major Deliverables
 
