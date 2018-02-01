@@ -52,7 +52,7 @@ For this project we decided to use "User Stories" to help clarify and specify th
 * **NLTK** for NLP
 * **Elasticsearch** for search
 * **pdfquery** for PDF scraping
-* **Bootstrap** for HTML/CSS/JQuery
+* **ReactJS** for HTML/CSS/JQuery
 * **D3.js** for visualizations
 * **Django** for web framework
 
