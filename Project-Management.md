@@ -1,3 +1,17 @@
+The Project Management document outlines how the various tasks will be completed, and who has what responsibilities on our team.
+
+# Project Roles
+#### Sprint 1: Feb 1
+* Client and consultant communications - Julienne
+* Class diagram - Julienne, Cecilia
+* High Level design diagram - Vuk
+* Component diagram - Austin
+* Glossary, List of similar product, List of technologies - Vuk
+* Release planning, Gantt chart - Chris
+* UI navigation diagram - Julienne, Cecilia
+* Requirements Specification Doc - Austin, Greg
+* NLP background research - Greg, Vuk
+
 # Release Planning
 
 ### [[Gantt Chart|Gantt-Chart]]
