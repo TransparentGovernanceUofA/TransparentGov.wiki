@@ -67,7 +67,14 @@ Components
   * DataDumpParser - This component handles obtaining a data dump from a user, understanding where to send the data and when to call other components to transcribe or tag data when needed, and sends the results to be stored.
   * DatabaseManager - This component handles the storage and retrieval of all collected data.
 
+
 # Technical Resources
+* **NLTK** for NLP
+* **Elasticsearch** for search
+* **pdfquery** for PDF scraping
+* **Bootstrap** for HTML/CSS/JQuery
+* **D3.js** for visualizations
+* **Django** for web framework
 
 
 # Similar Products
