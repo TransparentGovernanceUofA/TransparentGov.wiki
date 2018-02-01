@@ -44,9 +44,10 @@ For this project we decided to use "User Stories" to help clarify and specify th
 
 
 # UML Class Diagram
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Diagram_Sprint_1.png)
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Class_Diagram.png)
 
-Please find the UML Class diagram on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Diagram_Sprint_1.png) page.
+Please find the UML Class diagram file on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Class_Diagram.png) page.
+
 
 # UML Component Diagram
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/Component_Diagram.png)
