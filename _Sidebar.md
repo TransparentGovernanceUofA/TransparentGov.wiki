@@ -8,8 +8,21 @@
     * [[Storyboarding|Requirements#storyboarding]]
     * User Stories/Use Cases
       * [User Stories](User-Stories)
-    * [[UML|Requirements#UML]]
     * [[Technical Resources|Requirements#technical-resources]]
     * [[Similar Products|Requirements#similar-products]]
+  * [Software-Design Document](Software-Des)
+    * [[High Level Design Diagram|Requirements#UML]]
+    * [[Component Diagram|Requirements#UML]]
+    * [[Class Diagram|Requirements#UML]]
+  * [Project Management](Proj-Manage)
+    * [[Project Roles|Requirements#release-planning]]
     * [[Release Planning|Requirements#release-planning]]
       * [Gantt Chart](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Gantt-Chart)
+
+* Not Yet Developed
+  * Test Documentation
+  * Client Documentation
+    * User Manual
+    * Operation Guide
+  * Presentation
+  * Screencast
