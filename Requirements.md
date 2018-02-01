@@ -88,6 +88,8 @@ Please find the UML Component diagram file on [this](https://github.com/Transpar
 
 [Google book search](https://books.google.com/)
 
+[City of Calgary Council and Committee Agendas, Minutes](http://www.calgary.ca/CA/city-clerks/Pages/Legislative-services/Agenda-Minutes.aspx)
+
 
 
 # Release Planning
