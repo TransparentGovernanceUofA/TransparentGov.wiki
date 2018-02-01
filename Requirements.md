@@ -29,7 +29,7 @@ Additionally, a secondary objective is to add a system that will scan these minu
 # Storyboarding
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram.png)
 
-Please find the UI Navigation Diagram on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram_Sprint1.png) page.
+Please find the UI Navigation Diagram on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram.png) page.
 
 A similar working example of the visualization can be found [here](https://cdn.rawgit.com/hkelly93/d3-relationshipGraph/master/examples/index.html).
 
