@@ -7,7 +7,7 @@ The Project Management document outlines how the various tasks will be completed
 * High Level design diagram - Vuk
 * Component diagram - Austin
 * Glossary, List of similar product, List of technologies - Vuk
-* Release planning, Gantt chart - Chris
+* Release planning, Gantt chart - Chris, Cecilia
 * UI navigation diagram - Julienne, Cecilia
 * Requirements Specification Doc - Austin, Greg
 * NLP background research - Greg, Vuk
