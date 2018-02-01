@@ -11,9 +11,9 @@
     * [[Technical Resources|Requirements#technical-resources]]
     * [[Similar Products|Requirements#similar-products]]
   * [Software-Design Document](Software-Design)
-    * [[High Level Design Diagram|Software-Design#UML]]
-    * [[Component Diagram|Software-Design#UML]]
-    * [[Class Diagram|Software-Design#UML]]
+    * [[High Level Design Diagram|Software-Design#high-level-diagram]]
+    * [[Component Diagram|Software-Design#uml-component-diagram]]
+    * [[Class Diagram|Software-Design#uml-class-diagram]]
   * [Project Management](Project-Management)
     * [[Project Roles|Project-Management#project-roles]]
     * [[Release Planning|Project-Management#release-planning]]
