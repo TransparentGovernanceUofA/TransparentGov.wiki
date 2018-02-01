@@ -1,3 +1,5 @@
+This document outlines the design of the software, from which classes will be used and how responsibilities will be delegated, to the physical components, their relations to each other, and which software components they will handle. The following diagrams are in increasing order of detail.
+
 # High Level Diagram
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/High_Level_Diagram.png)
 
