@@ -10,7 +10,7 @@
       * [User Stories](User-Stories)
     * [[Technical Resources|Requirements#technical-resources]]
     * [[Similar Products|Requirements#similar-products]]
-  * [Software-Design Document](Software-Des)
+  * [Software-Design Document](Software-Design)
     * [[High Level Design Diagram|Requirements#UML]]
     * [[Component Diagram|Requirements#UML]]
     * [[Class Diagram|Requirements#UML]]
