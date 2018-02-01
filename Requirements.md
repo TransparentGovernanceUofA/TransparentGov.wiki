@@ -48,6 +48,18 @@ For this project we decided to use "User Stories" to help clarify and specify th
 
 Please find the UML Class diagram on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Diagram_Sprint_1.png) page.
 
+# UML Component Diagram
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/Component_Diagram.png)
+
+Please find the UML Component diagram file on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/Component_Diagram.png) page.
+
+Components
+* Website - This subsystem handles all components related to the website; the delivery of web pages, retrieving user interactions on the website, and producing visual components that the end-user will see.
+  * Webserver - This component handles the delivery of webpages, and the retrieval and delivery of user requests (such as searches), passing them off to the appropriate component to handle.
+  * SearchEngine - This component deals with coordinating searches that have been submitted to the site. It passes off the search string, handles the result sets that are returned, and provides the result set to the visualizer to obtain visualizations before returning the complete result set formatted ready for the webserver to deliver.
+  * Visualizer - This component handles creating visualizations from a search result set. It produces the appropriate visualization, or in the case of multiple options the requested visualization type, and then returns the visualization in a web ready format.
+* AnalysisTools
+* IngestionTools
 
 # Technical Resources
 
