@@ -84,6 +84,10 @@ Please find the UML Component diagram file on [this](https://github.com/Transpar
 
 
 # Similar Products
+[City of Edmonton Council and Committee Meetings Motions](https://data.edmonton.ca/City-Administration/2013-2017-Council-And-Committee-Meetings-Motions/smk2-dtnx/data)
+
+[Google book search](https://books.google.com/)
+
 
 
 # Release Planning
