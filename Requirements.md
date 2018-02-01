@@ -60,7 +60,7 @@ For this project we decided to use "User Stories" to help clarify and specify th
 # Similar Products
 * City of Edmonton [Council and Committee Meetings Motions](https://data.edmonton.ca/City-Administration/2013-2017-Council-And-Committee-Meetings-Motions/smk2-dtnx/data)
 
-* [Google book search](https://books.google.com/)
-
 * City of Calgary [Council and Committee Agendas, Minutes](http://www.calgary.ca/CA/city-clerks/Pages/Legislative-services/Agenda-Minutes.aspx)
+
+* [Google book search](https://books.google.com/)
 
