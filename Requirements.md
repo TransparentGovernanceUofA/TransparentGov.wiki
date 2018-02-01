@@ -27,7 +27,7 @@ Additionally, a secondary objective is to add a system that will scan these minu
 **Interactive Visualization:** Display of search results frequency that a citizen or member can interactive with.
 
 # Storyboarding
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram_Sprint1.png)
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram.png)
 
 Please find the UI Navigation Diagram on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram_Sprint1.png) page.
 
