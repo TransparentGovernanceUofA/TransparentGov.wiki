@@ -1,3 +1,5 @@
+This document outlines the project requirements. Each section works to paint a picture of what the system must do, and in some cases what it will not be doing. The document begins with a high level over-view and drills down in detail. The most detailed section is the User Stories, which contain itemized and categorized descriptions of specific features, and whether or not they will be handled in the minimal viable product (MVP).
+
 # Project Overview
 
 The University of Alberta hosts various standing GFC committees which discuss issues and make decisions regarding the future of courses, instruction, and policy at the university. The content of these meetings are public record, but as they stand are incredibly difficult to filter and find relevant information for a given topic. 
