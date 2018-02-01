@@ -31,10 +31,12 @@ Additionally, a secondary objective is to add a system that will scan these minu
 
 Please find the UI Navigation Diagram on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram_Sprint1.png) page.
 
+A similar working example of the visualization can be found [here](https://cdn.rawgit.com/hkelly93/d3-relationshipGraph/master/examples/index.html).
+
 Please note that the visualization for the results page is subject to change. Nevertheless, the _flow_ of the diagram will not change (e.g., advanced search page => results page). 
 
 For the visualization, we are considering the following alternatives:
- 1. [Story Map Visualization](https://i.ytimg.com/vi/DWR1LbXMImY/maxresdefault.jpg)
+ 1. [Story Map](https://i.ytimg.com/vi/DWR1LbXMImY/maxresdefault.jpg)
     * Every 'story' is a mention; every 'column' is a committee; each month is a 'row'. This way, all meetings across all committees in the same month are in the same row. Selecting a mention will show the user the item he or she is searching for, as opposed to scrolling through a list. 
 
 
