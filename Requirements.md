@@ -69,6 +69,10 @@ Components
   * DataDumpParser - This component handles obtaining a data dump from a user, understanding where to send the data and when to call other components to transcribe or tag data when needed, and sends the results to be stored.
   * DatabaseManager - This component handles the storage and retrieval of all collected data.
 
+# High Level Diagram
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/High_Level_Diagram.png)
+
+Please find the UML Component diagram file on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/High_Level_Diagram.png) page.
 
 # Technical Resources
 * **NLTK** for NLP
