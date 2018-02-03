@@ -25,6 +25,6 @@ Components
   * DatabaseManager - This component handles the storage and retrieval of all collected data.
 
 # UML Class Diagram
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Class_Diagram.png)
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Class_Diagram_revised.png)
 
-Please find the UML Class diagram file on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Class_Diagram.png) page.
+Please find the UML Class diagram file on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Class_Diagram_revised.png) page.
