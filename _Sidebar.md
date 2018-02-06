@@ -18,7 +18,7 @@
     * [[Project Roles|Project-Management#project-roles]]
     * [[Release Planning|Project-Management#release-planning]]
       * [Gantt Chart](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Gantt-Chart)
-
+* [Grades](Grades)
 * Not Yet Developed
   * Test Documentation
   * Client Documentation
