@@ -17,6 +17,7 @@ Wildcard 5
 **TOTAL 90**
 
 
+
 * The description is clear, and the glossary provides the definition of most of the key terms in the project.
   * The glossary does not include what a GFC is.
 * The user stories cover the main functionalities of the search application.
