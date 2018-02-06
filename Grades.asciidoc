@@ -1,0 +1,31 @@
+# Sprint 1
+
+Requirements Specification 20
+
+UI Navigation 15
+
+High-Level Design 15
+
+Release Planning 15
+
+Project Overview 15
+
+Meetings and Demos 5
+
+Wildcard 5
+
+**TOTAL 90**
+
+
+* The description is clear, and the glossary provides the definition of most of the key terms in the project.
+  * The glossary does not include what a GFC is.
+* The user stories cover the main functionalities of the search application.
+  * The user stories are grouped by features.
+  * US.10 could be rephrased, because I think “guide through a complex search” is not accurate.
+* The design diagram follow the design of typical single page web applications.
+  * The components and classes have a few minor inconsistencies regarding the packages and notation.
+* The storyboard is easy to follow and presents an intuitive interface.
+* The release plan only considers the next sprint.
+  * The tasks in sprint 2 is reasonable, and the tasks have been assigned.
+* Meetings are documented properly.
+* Issues have to be divided (NLP is too big).  Issues have not been assigned.
