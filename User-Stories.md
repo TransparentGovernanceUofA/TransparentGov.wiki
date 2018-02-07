@@ -796,7 +796,7 @@ eg2: Adam - Did you mean Adam Brown or Adam Smith?)</td>
 
 # Tertiary User Stories
 
-These user stories describe features of the system that may be useful to keep in mind, but will not be implemented by the team at this time. This is useful for keeping track of which parts of the system need to be made extensible for future development.
+These user stories describe features of the system that may be useful to keep in mind, but `will not` be implemented by the team at this time. This is useful for keeping track of which parts of the system need to be made extensible for future development.
 
 
 
