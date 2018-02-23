@@ -374,7 +374,7 @@ The following user stories outline the MVP (minimum viable product), or the prod
   </tr>
   <tr>
     <td>Story</td>
-    <td>As a Citizen or Member I want to be guided through a complex search so that I can learn to use the more advanced features of the search</td>
+    <td>As a Citizen or Member I want to have the option of building an advanced search from pre-defined drop-downs so that I can make an advanced search with little query language knowledge.</td>
   </tr>
   <tr>
     <td>Involved Actors</td>
