@@ -2,7 +2,7 @@ This document outlines the project requirements. Each section works to paint a p
 
 # Project Overview
 
-The University of Alberta hosts various standing GFC committees which discuss issues and make decisions regarding the future of courses, instruction, and policy at the university. The content of these meetings are public record, but as they stand are incredibly difficult to filter and find relevant information for a given topic. 
+At the University of Alberta the General Faculties Council (GFC) and it’s standing committees discuss issues and make decisions regarding the future of courses, instruction, and policy at the university. The content of these meetings are public record, but as they stand are incredibly difficult to filter and find relevant information for a given topic. 
 
 Therefore, the first objective of this project is to **provide a search service for the minutes of the various standing GFC committees**, to support transparency with the public.
 
@@ -27,6 +27,8 @@ Additionally, a secondary objective is to add a system that will scan these minu
 **Advanced Search:** Up to a 7 word search. Results of advanced search returned in 5 seconds or less.
 
 **Interactive Visualization:** Display of search results frequency that a citizen or member can interactive with.
+
+**GFC:** General Faculties Council, a body of administrative staff at the University of Alberta who make larger decisions regarding the future of classes and instruction. Analyzing data produced from their meetings is the focus of this project.
 
 # Storyboarding
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram.png)
