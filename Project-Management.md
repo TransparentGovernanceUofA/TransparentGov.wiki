@@ -66,6 +66,8 @@ The Project Management document outlines how the various tasks will be completed
   * [US.1](User-Stories)
   * [US.3](User-Stories)
 
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/gantt_chart_with_details_pt2.PNG)
+
 #### Sprint 3: Mar 15
 * PDF Scraping
   * Identify individual portions of a pdf such as item or paragraph
