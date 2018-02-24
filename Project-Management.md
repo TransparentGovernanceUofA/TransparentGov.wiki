@@ -12,6 +12,28 @@ The Project Management document outlines how the various tasks will be completed
 * Requirements Specification Doc - Austin, Greg
 * NLP background research - Greg, Vuk
 
+#### Sprint 2: Feb 26
+* PDF Scraping - Austin, Greg
+* NLP - Greg, Austin
+* Django - Cecilia, Julienne
+* Elastic Search - Julienne, Cecilia
+* Vue, Front End - Vuk, Chris, Austin
+
+#### Sprint 3: Mar 15
+* PDF Scraping - Greg
+* NLP - Greg
+* Django - Cecilia, Julienne
+* Elastic Search - Julienne, Cecilia
+* Vue - Vuk, Chris
+* Visualizations - Austin
+
+#### Sprint 4: Apr 5
+* UI - Vuk, Chris
+* Documentation - Austin
+* Visualizations - Austin
+* Elastic Search - Julienne, Cecilia
+* NLP - Greg
+
 # Release Planning
 
 ### [[Gantt Chart|Gantt-Chart]]
@@ -43,3 +65,33 @@ The Project Management document outlines how the various tasks will be completed
   * Elastic Search
   * [US.1](User-Stories)
   * [US.3](User-Stories)
+
+#### Sprint 3: Mar 15
+* PDF Scraping
+  * Identify individual portions of a pdf such as item or paragraph
+  * Creation of JSON object for easier elastic search handling
+* NLP
+  * Identification of keywords across separate PDFs
+* Django
+  * Automatic deployment of new configurations to Cybera
+* Elastic Search
+  * Addition of necessary indecies to handle new NLP information
+* Vue
+  * Creation of advanced search interface
+* Visualizations - Austin
+  * Addition of visualization for people/committees
+
+#### Sprint 4: Apr 5
+* UI
+  * Finish search interface to include all visualizations
+  * Add sufficient ties between interfaces to allow easy navigation
+* Documentation
+  * Produce user documentation
+  * Produce deployment documentation
+* Visualizations
+  * Addition of visualization for motions
+* Elastic Search
+  * Addition of new indecies and queries for new NLP features.
+* NLP
+  * Detect topics from paragraphs
+
