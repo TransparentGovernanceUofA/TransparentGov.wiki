@@ -2,3 +2,4 @@
 
 Gantt Chart with Details
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/gantt_chart_with_details.png)
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/gantt_chart_with_details_pt2.PNG)
