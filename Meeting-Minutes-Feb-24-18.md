@@ -8,4 +8,4 @@ CSC-262 | 13:00 - 16:00 | 3hr
 * Talked about state of the Project
 
 
-![](https://lh3.google.com/u/0/d/1HDQ7Gxi-sZCQBjGbSHgYYHZ728SF4U4g=w2880-h1560-iv1)
+![](https://image.ibb.co/dNHHFx/Photo_on_2018_02_26_at_1_21_PM.jpg)
