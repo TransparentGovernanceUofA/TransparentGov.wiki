@@ -30,6 +30,8 @@ Additionally, a secondary objective is to add a system that will scan these minu
 
 **GFC:** General Faculties Council, a body of administrative staff at the University of Alberta who make larger decisions regarding the future of classes and instruction. Analyzing data produced from their meetings is the focus of this project.
 
+**Structured Data:** Excel data dump offered by the client, containing information about committee names and attendance.
+
 # Storyboarding
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram.png)
 
