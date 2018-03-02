@@ -13,7 +13,5 @@ CSC-262 | 14:00 - 14:30 | 30 min
 * COnfused by the multiple different DB schemes the project has? Cecilia explains. The tools are not working to connect the front and backend like expected, and we are dealing with several alpha level tools.
   * Why not have the front-end just query Elasticsearch directly?
   * Do we need to have an API?
-  * 
+  * Can have the backend just handle putting data. Not require another layer to let frontend reach elastic search.
 
-
-![](https://image.ibb.co/dNHHFx/Photo_on_2018_02_26_at_1_21_PM.jpg)
