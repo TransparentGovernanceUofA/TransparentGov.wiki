@@ -24,7 +24,11 @@ Components
   * DataDumpParser - This component handles obtaining a data dump from a user, understanding where to send the data and when to call other components to transcribe or tag data when needed, and sends the results to be stored.
   * DatabaseManager - This component handles the storage and retrieval of all collected data.
 
-# UML Class Diagram
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Class_Diagram_revised.png)
+# UML Class Diagrams
+## Back end
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/django-haystack/doc/UML_Class_Backend.png)
+Please find the UML Class for back end on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/django-haystack/doc/UML_Class_Backend.png) page. 
 
-Please find the UML Class diagram file on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_Class_Diagram_revised.png) page.
+## Scraping and Analysis
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/django-haystack/doc/UML_Class_DataScraper_Analysis.png)
+Please find the UML Class for scraping and analysis on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/django-haystack/doc/UML_Class_DataScraper_Analysis.png) page.
