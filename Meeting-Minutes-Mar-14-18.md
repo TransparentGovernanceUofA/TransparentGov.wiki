@@ -4,7 +4,7 @@ Location | Time | Duration
 CSC-262 | 12:00 - 14:00 | 2 hrs
 
 # Diego
-* Team reported progress from last meeting, but nothing big enough to demo
+* Team reported progress from last meeting (highlighting feature, updated URL routing), but nothing big enough to demo
 * Assured him that focus will be on updating documents for the final day before the sprint is due
 
 # Team Meeting
