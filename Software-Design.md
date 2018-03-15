@@ -32,3 +32,7 @@ Please find the UML Class for back end on [this](https://github.com/TransparentG
 ## Scraping and Analysis
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/django-haystack/doc/UML_Class_DataScraper_Analysis.png)
 Please find the UML Class for scraping and analysis on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/django-haystack/doc/UML_Class_DataScraper_Analysis.png) page.
+
+## UML Front End
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_FRONT_END.png)
+Please find the UML front end [here](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/UML_FRONT_END.png) page.
