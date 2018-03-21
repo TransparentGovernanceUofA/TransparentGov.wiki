@@ -1,3 +1,30 @@
+# Sprint 3
+ 
+Requirements Specification 5
+UI Navigation 5
+Detailed Design 10
+Codebase 35
+Tests 20
+Meetings and Demos 9
+Wildcard 13
+**TOTAL 97**
+ 
+* The requirements and UI mockups remained stable, since there were no substantial errors or inconsistencies found in the previous sprint.
+* The code is organized and commented properly.
+* The UML diagrams addressed the feedback provided in the previous sprint.
+* The visualization of the results is presented as a zoomable timeline, and a network.
+  * The network visualization is not integrated yet with real data.  Additionally, the team may be force to drop this visualization due to time constraints.
+* The prototype is integrated with the documents in the backend, and produce reasonable snippets.
+* The code is properly documented and organized.
+* The code matches the design diagrams.
+* A few tests for edge cases have been added.
+* The team is using Travis for CI.
+* The team keeps a good documentation for meetings.
+* The issues have been assigned and closed properly.
+* Two members (Gregory and Christopher) of the team have not been committing code as frequently as other members.  The reason seems to be that they are implementing pair-programming.  Nevertheless, they were advised to commit also from the partner account.
+* The ingestion system needs to be integrated.
+* Eleni suggested some changes in the UI.
+
 # Sprint 2
 
 Requirements Specification 5
