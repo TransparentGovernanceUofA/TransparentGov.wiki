@@ -1,12 +1,19 @@
 # Sprint 3
  
 Requirements Specification 5
+
 UI Navigation 5
+
 Detailed Design 10
+
 Codebase 35
+
 Tests 20
+
 Meetings and Demos 9
+
 Wildcard 13
+
 **TOTAL 97**
  
 * The requirements and UI mockups remained stable, since there were no substantial errors or inconsistencies found in the previous sprint.
