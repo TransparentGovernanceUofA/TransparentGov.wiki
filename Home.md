@@ -8,3 +8,5 @@ Welcome to the TransparentGov wiki!
 Rolling Bibliography:
 
 * Trianglify used to produce a background image for the project: https://qrohlf.com/trianglify-generator/
+* For creating custom help tips css: https://tutorialzine.com/2014/07/css-inline-help-tips
+* For using custom vuejs date picker: https://github.com/ankurk91/vue-bootstrap-datetimepicker
