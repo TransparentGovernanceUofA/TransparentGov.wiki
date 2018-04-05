@@ -66,7 +66,7 @@ The Project Management document outlines how the various tasks will be completed
   * [US.1](User-Stories)
   * [US.3](User-Stories)
 
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/gantt_chart_with_details_pt2.PNG)
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/updated-gantt-chart.png)
 
 #### Sprint 3: Mar 15
 * PDF Scraping
@@ -82,6 +82,8 @@ The Project Management document outlines how the various tasks will be completed
   * Creation of advanced search interface
 * Visualizations - Austin
   * Addition of visualization for people/committees
+
+
 
 #### Sprint 4: Apr 5
 * Data Development
