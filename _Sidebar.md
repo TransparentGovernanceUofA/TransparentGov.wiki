@@ -22,7 +22,7 @@
 * [[Test Documentation|Test documentation]]
 * Client Documentation
   * [User Manual](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/OpenGov_Manual.pdf)
-  * Operation Guide
+  * Operation Guide(https://docs.google.com/document/d/1V6Pul39F5D9_ZSkRir3-j0o4L3IsY3FRrkLiXy1tknU/edit?usp=sharing)
 * Not Yet Developed
   * Presentation
   * Screencast
