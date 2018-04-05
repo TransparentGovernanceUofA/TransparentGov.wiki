@@ -7,7 +7,7 @@ Please find the High Level Architecture diagram file on [this](https://github.co
 
 
 # UML Component Diagram
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/Component_Diagram.png)
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/component%20diagram.png)
 
 Please find the UML Component diagram file on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/Component_Diagram.png) page.
 
