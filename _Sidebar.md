@@ -19,7 +19,7 @@
     * [[Release Planning|Project-Management#release-planning]]
       * [Gantt Chart](https://github.com/TransparentGovernanceUofA/TransparentGov/wiki/Gantt-Chart)
 * [Grades](Grades)
-* Test Documentation
+* [[Test Documentation|Test documentation]]
 * Client Documentation
   * [User Manual](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/OpenGov_Manual.pdf)
   * Operation Guide
