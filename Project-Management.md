@@ -28,8 +28,8 @@ The Project Management document outlines how the various tasks will be completed
 * Visualizations - Austin
 
 #### Sprint 4: Apr 5
-* UI - Vuk, Chris
-* Documentation - Austin
+* UI - Vuk, Chris, Ausin
+* Documentation - Austin, Greg
 * Visualizations - Austin
 * Elastic Search - Julienne, Cecilia
 * Data Scarping, Query Analysis - Greg, Julienne, Cecilia
