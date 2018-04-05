@@ -26,13 +26,13 @@ Components
 
 # UML Class Diagrams
 ## Back end
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/django-haystack/doc/UML_Class_Backend.png)
-Please find the UML Class for back end on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/django-haystack/doc/UML_Class_Backend.png) page. 
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/backend_uml.png)
+Please find the UML Class for back end on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/backend_uml.png) page. 
 
 ## Scraping and Analysis
 ![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/UML_Class_DataScraper.png)
 Please find the UML Class for scraping and analysis on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/UML_Class_DataScraper.png) page.
 
 ## UML Front End
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/backend_uml.png)
-Please find the UML front end [here](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/backend_uml.png) page.
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/frontend_uml.png)
+Please find the UML front end [here](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/frontend_uml.png) page.
