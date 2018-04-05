@@ -12,6 +12,8 @@ CSC-262 | 12:00 - 14:00 | 2 hrs
     * Switched to Apache Tika over PDF Miner, was able to preserve Layout.
 * Discussion on serving PDFs
     * Julienne and Cecilia still discussed how PDFs were going to be served in the system; concluded that more research should be done on what could be done
+* NLP
+    * NLP will be applied to queries alone with separate tool. There is no available training data for governmental queries that would be useful in applying. This engine is also a PDF server, not a personal assistant. 
 
 * Client emailed to arrange meeting to show progress
 * Focusing on searching with real data, implementing Advanced Search and Filtering capabilities, connecting visualization with data, and serving PDFs/attachments
