@@ -32,7 +32,7 @@ The Project Management document outlines how the various tasks will be completed
 * Documentation - Austin
 * Visualizations - Austin
 * Elastic Search - Julienne, Cecilia
-* NLP - Greg
+* Data Scarping, Query Analysis - Greg, Julienne, Cecilia
 
 # Release Planning
 
@@ -84,6 +84,8 @@ The Project Management document outlines how the various tasks will be completed
   * Addition of visualization for people/committees
 
 #### Sprint 4: Apr 5
+* Data Development
+  * Non-nested JSON format for PDFS
 * UI
   * Finish search interface to include all visualizations
   * Add sufficient ties between interfaces to allow easy navigation
@@ -95,5 +97,5 @@ The Project Management document outlines how the various tasks will be completed
 * Elastic Search
   * Addition of new indecies and queries for new NLP features.
 * NLP
-  * Detect topics from paragraphs
+  * Detect topics in Queries
 
