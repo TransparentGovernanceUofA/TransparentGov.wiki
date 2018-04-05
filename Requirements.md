@@ -33,9 +33,9 @@ Additionally, a secondary objective is to add a system that will scan these minu
 **Structured Data:** Excel data dump offered by the client, containing information about committee names and attendance.
 
 # Storyboarding
-![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram.png)
+![](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/StoryBoard_UI_Diagram.png)
 
-Please find the UI Navigation Diagram on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/master/doc/StoryBoard_UI_Diagram.png) page.
+Please find the UI Navigation Diagram on [this](https://github.com/TransparentGovernanceUofA/TransparentGov/blob/dev/doc/StoryBoard_UI_Diagram.png) page.
 
 A similar working example of the visualization can be found [here](https://cdn.rawgit.com/hkelly93/d3-relationshipGraph/master/examples/index.html).
 
@@ -53,9 +53,8 @@ For this project we decided to use "User Stories" to help clarify and specify th
 
 
 # Technical Resources
-* **NLTK** for NLP
 * **Elasticsearch** for search
-* **pdfquery** for PDF scraping
+* **Apache Tika** for PDF scraping
 * **ReactJS** for HTML/CSS/JQuery
 * **D3.js** for visualizations
 * **Django** for web framework
