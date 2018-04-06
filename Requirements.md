@@ -57,6 +57,7 @@ For this project we decided to use "User Stories" to help clarify and specify th
 * **VueJS** for Frontend HTML/CSS/JQuery
 * **Django** for Backend web framework
 * **Apache Tika** for PDF scraping
+* **Logstash** for ingesting structured data
 * **Vis.js** for visualizations
 
 
