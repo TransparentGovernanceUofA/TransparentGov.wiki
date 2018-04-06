@@ -12,3 +12,4 @@ Rolling Bibliography:
 * For using custom vuejs date picker: https://github.com/ankurk91/vue-bootstrap-datetimepicker
 * For help pop up page https://vuejsexamples.com/a-simple-modal-component-for-vuejs/
 * For ingesting structured data (excel documents): https://www.elastic.co/downloads/logstash
+* For connecting Django with Elasticsearch: https://github.com/django-haystack/django-haystack
