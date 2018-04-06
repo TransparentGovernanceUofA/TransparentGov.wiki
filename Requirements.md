@@ -53,11 +53,11 @@ For this project we decided to use "User Stories" to help clarify and specify th
 
 
 # Technical Resources
-* **Elasticsearch** for search
+* **Elasticsearch** for search functionality
+* **VueJS** for Frontend HTML/CSS/JQuery
+* **Django** for Backend web framework
 * **Apache Tika** for PDF scraping
-* **ReactJS** for HTML/CSS/JQuery
-* **D3.js** for visualizations
-* **Django** for web framework
+* **Vis.js** for visualizations
 
 
 # Similar Products
