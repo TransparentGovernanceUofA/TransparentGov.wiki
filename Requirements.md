@@ -59,7 +59,7 @@ For this project we decided to use "User Stories" to help clarify and specify th
 * **Apache Tika** for PDF scraping
 * **Logstash** for ingesting structured data
 * **Vis.js** for visualizations
-
+* **Nginx** and **Gunicorn** for deployment
 
 # Similar Products
 * City of Edmonton [Council and Committee Meetings Motions](https://data.edmonton.ca/City-Administration/2013-2017-Council-And-Committee-Meetings-Motions/smk2-dtnx/data)
