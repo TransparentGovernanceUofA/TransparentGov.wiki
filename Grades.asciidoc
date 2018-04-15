@@ -1,3 +1,33 @@
+# Sprint 4
+ 
+Requirements Specification 5
+
+Mockups & Storyboard 5
+
+Documentation & Deployment 10
+
+Codebase 35
+
+Tests 20
+
+Meetings and Demos 10
+
+Wildcard 15
+
+**TOTAL 100**
+ 
+ 
+* Requirements specification and storyboard remained stable, compared to the previous sprint.
+* The mockups was improved with screenshots of the final version of the application.
+* Nice and simple user manual with screenshots.
+* Administrator documentation could be more detailed, including how to install the database, for example.
+* Minor inconsistencies in file naming.  For example, PastMaterialScraper.py does not start with lowercase, like most of the others.
+* Code is properly documented, and although does not follow standards to auto-generate project documentation, it describes the parameters and returned objects.
+* High test coverage: 89%.
+* The user interface is clean and intuitive.
+* The application seems to be working as expected.
+
+
 # Sprint 3
  
 Requirements Specification 5
